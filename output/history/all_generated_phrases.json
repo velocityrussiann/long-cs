@@ -25775,7 +25775,399 @@
       "transliteration": "VYhnu se TA dy SHO dum, KDYZ pu jdu TAKhle?",
       "category": "Asking for Directions",
       "generated_at": "2026-11-30T11:46:48.426089"
+    },
+    {
+      "english": "I lift with calm, not force.",
+      "czech": "Zvedám s klidem, ne silou.",
+      "transliteration": "Zvedám S KLIDem, ne silou.",
+      "category": "Strength",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Today I train, even if annoyed.",
+      "czech": "Dnes trénuju, i když jsem naštvaný.",
+      "transliteration": "Dnes TRÉNUJU, i když jsem NAŠtvany.",
+      "category": "Strength",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "I let my legs carry me.",
+      "czech": "Nechám nohy, ať mě unesou.",
+      "transliteration": "NeCHÁm NOhy, ať mě UNeSou.",
+      "category": "Strength",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "I choose form over speed.",
+      "czech": "Volím techniku před rychlostí.",
+      "transliteration": "VoLÍm TECHnIku před RYChlostí.",
+      "category": "Strength",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "I stand tall, shoulders soft.",
+      "czech": "Stojím vzpřímeně, ramena mám měkká.",
+      "transliteration": "STojím VZpřímeně, raMEna mám MĚKKÁ.",
+      "category": "Strength",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "I finish, then I thank my body.",
+      "czech": "Dokončím a pak poděkuju svému tělu.",
+      "transliteration": "DoKONčím a pak PODěkuju svému TĚlu.",
+      "category": "Strength",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "My mind stays on the next rep.",
+      "czech": "Mysl mi jede jen na další opakování.",
+      "transliteration": "Mysl mi JEde jen na DAlsí OpaKOVání.",
+      "category": "Strength",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Do you have an early breakfast?",
+      "czech": "Můžete zajistit snídani už brzy ráno?",
+      "transliteration": "Můzete zajistit snidani uZ brzy rAno?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Could I get a quieter room?",
+      "czech": "Můžu dostat pokoj, který je tišší?",
+      "transliteration": "MůzU dostat pokoj, kterY je tIššÍ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Do you offer luggage storage today?",
+      "czech": "Můžu si dnes uložit zavazadla?",
+      "transliteration": "MůzU si dnes uložit zavazadla?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Where is the reception desk?",
+      "czech": "Kde je recepce?",
+      "transliteration": "Kde je recepce?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Can I reserve a parking spot?",
+      "czech": "Je možné si rezervovat parkovací místo?",
+      "transliteration": "Je možnÉ si rezervovat parkovacÍ mÍsto?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Is there a shower or bathtub?",
+      "czech": "Je v pokoji sprcha, nebo vana?",
+      "transliteration": "Je v pokoji sprcha, nebo vana?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Do you provide toiletries in the room?",
+      "czech": "Dáváte do pokoje kosmetiku a hygienu?",
+      "transliteration": "Dáváte do pokoje kosmetiku a hygienu?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Let yourself pause, right now.",
+      "czech": "Dopřej si teď malou pauzu.",
+      "transliteration": "dopřej si TEĎ malou pauzu",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Breathe in, then exhale longer.",
+      "czech": "Nadechni se, pak vydechni o něco déle.",
+      "transliteration": "NAdechni se, pak vydeCHni o něco déle",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Feel the air on your lips.",
+      "czech": "Cítíš vzduch na rtech.",
+      "transliteration": "CÍTíš vzduch na rtech",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Unclench your hands, just a bit.",
+      "czech": "Uvolni ruce, jen trochu.",
+      "transliteration": "uvolni RUce, jen TROchu",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Soften your grip on the moment.",
+      "czech": "Pusť ten okamžik trochu z ruky.",
+      "transliteration": "pusť ten OKamžik troCHU z ruky",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Notice your posture without changing it.",
+      "czech": "Všímej si držení těla, aniž ho měníš.",
+      "transliteration": "VŠÍmej si DRŽENÍ těla, aniž ho MĚníš",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Feel your chest expand with breath.",
+      "czech": "Zaznamenávej, jak se ti rozpíná hrudník.",
+      "transliteration": "zaZNAmeňvej, jak se ti rozPÍná HRUDník",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Let’s plan a real date together.",
+      "czech": "Naplánujme spolu opravdové rande, prosím.",
+      "transliteration": "NAPLÁNUJME spolu opravdové RAN-de, pro-sím.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "I love hearing your laugh.",
+      "czech": "Miluju, jak se směješ.",
+      "transliteration": "MI-lu-ju, jak se SME-ješ.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Can we make time for us?",
+      "czech": "Můžeme si udělat čas jen pro nás?",
+      "transliteration": "MŮ-že-me si u-DĚ-lat čas jeNOM pro NÁS?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "I felt a spark when we met.",
+      "czech": "Když jsme se potkali, cítila jsem jiskru.",
+      "transliteration": "Když jsme se POT-ka-li, CI-ti-la jsem JIS-kru.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Your presence calms me right now.",
+      "czech": "S tebou je mi teď klidněji.",
+      "transliteration": "S te-bou je mi teď KLID-ně-ji.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "I want to see you after work.",
+      "czech": "Rád tě uvidím po práci, jestli můžeš.",
+      "transliteration": "RÁD tě u-VID-ím po PRÁ-ci, jest-li mů-žeš.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "What’s your favorite kind of date?",
+      "czech": "Jaké rande máš nejradši?",
+      "transliteration": "JA-ké RAN-de máš nej-RAD-ši?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "You always make time for me.",
+      "czech": "Vždycky si pro mě najdeš čas,",
+      "transliteration": "Vzdycky si pro me najdes cas",
+      "category": "Friendship",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "I trust your judgment, always.",
+      "czech": "Důvěřuju tvému úsudku, vždycky.",
+      "transliteration": "Duvy̌efuju tvemu usudku, vzdycky",
+      "category": "Friendship",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Your honesty makes everything clearer.",
+      "czech": "Ta tvoje upřímnost to všechno vyjasní.",
+      "transliteration": "Ta tvoje upriimnost to vschochn vyjasni",
+      "category": "Friendship",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "We can disagree and still be okay.",
+      "czech": "Umíme se i pohádat, a pořád je to v pohodě.",
+      "transliteration": "Umime se i pohadat, a porad je to v pohode",
+      "category": "Friendship",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Thanks for cheering me on.",
+      "czech": "Díky, že mě povzbuzuješ,",
+      "transliteration": "Diky, ze me povzbuzujes",
+      "category": "Friendship",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "You remember the little things I love.",
+      "czech": "Pamatuješ si ty maličkosti, co mám rád",
+      "transliteration": "Pamatujes si ty maličkosti, co mam rad/a",
+      "category": "Friendship",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "When I’m stuck, you untangle it.",
+      "czech": "Když se zaseknu, ty mi to rozplétáš.",
+      "transliteration": "Kdyz se zaseknu, ty mi to rozpleteš",
+      "category": "Friendship",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Set a gentle daily standard",
+      "czech": "Nastav si jemný denní standard",
+      "transliteration": "Nastav si jEMný denní STANDARD",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Choose one hard thing first",
+      "czech": "Vyber si jednu těžkou věc jako první",
+      "transliteration": "VyBER si jeDNu TĚžkou VĚc jaKO PRVNÍ",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Practice calm during one stressful moment",
+      "czech": "Trénuj klid v jednom stresujícím momentu",
+      "transliteration": "TRÉnuj klid v jednom stresUjíCÍm MOmentu",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Move your body before your phone",
+      "czech": "Nejdřív hýbej tělem, pak ber telefon",
+      "transliteration": "NejdŘÍv HYbej TĚlem, pak bER telefon",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Clean up one thought, then act",
+      "czech": "Urovnej si jednu myšlenku, pak jednej",
+      "transliteration": "UROvnej si jeDNu MYSleňku, pak JEDej",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Say thank you, even for small wins",
+      "czech": "Řekni si díky, i za malé výhry",
+      "transliteration": "Řekni si DIKY, i za malé VYhry",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Turn fear into a friendly check-in",
+      "czech": "Proměň strach v přátelskou kontrolu",
+      "transliteration": "ProMĚň STRACH v přÁtelSkou KONtrolu",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "I slow down, then steer myself.",
+      "czech": "Zpomalím, a pak se nasměruju.",
+      "transliteration": "Zpomalím, a pak se NA-smě-ru-ju.",
+      "category": "Balance",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "I check my limits before I agree.",
+      "czech": "Než něco slíbím, zkontroluju své limity.",
+      "transliteration": "Než něco slíbím, zkon-TRO-lu-ju své LI-mity.",
+      "category": "Balance",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "My breath makes space for choices.",
+      "czech": "Díky dechu je v sobě místo na volby.",
+      "transliteration": "DÍ-ky dechu je v so-bě MÍ-sto na VOL-by.",
+      "category": "Balance",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "I balance work with real recovery.",
+      "czech": "Vyvažuju práci s opravdovým odpočinkem.",
+      "transliteration": "Vy-VÁ-žu-ju PRÁ-ci s o-paV-Di-vým od-po-ČIN-kem.",
+      "category": "Balance",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "I don’t rush my body’s signals.",
+      "czech": "Nespěchám, co mi říká tělo.",
+      "transliteration": "Nes-PE-chám, co mi ŘÍ-ká TĚ-lo.",
+      "category": "Balance",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "I pause, then commit to what matters.",
+      "czech": "Chvilku se zastavím, pak se rozhodnu pro to důležité.",
+      "transliteration": "CHVIL-ku se za-STAVím, pak se ROz-hod-nu pro to DŮ-le-ži-té.",
+      "category": "Balance",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "I loosen control and keep direction.",
+      "czech": "Uvolním kontrolu, ale držím směr.",
+      "transliteration": "Uvol-ním KON-tro-lu, ale DRŽím SMĚR.",
+      "category": "Balance",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "What time do you open today?",
+      "czech": "Kdy dnes otevíráte?",
+      "transliteration": "Kdy DNEs otevirate?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Do you have vegan pastries?",
+      "czech": "Míváte veganské pečivo?",
+      "transliteration": "Míváte VEGanské pečivo?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Can I try a tasting flight?",
+      "czech": "Můžu si dát ochutnávku kávy?",
+      "transliteration": "MŮžu si DAT OCHUTnávku kavy?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Is your sourdough still warm?",
+      "czech": "Máte ještě teplý kváskový chléb?",
+      "transliteration": "Mate JESte teply KVASkovy chléb?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Any whole grain bread available?",
+      "czech": "Můžu koupit celozrnný chléb?",
+      "transliteration": "MŮžu KOUpit celoZRNNy chléb?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "What kind of bread sells fastest?",
+      "czech": "Jaký chléb se nejrychleji prodává?",
+      "transliteration": "JAky chléb se nejRYCHleji PROdává?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-01T19:29:07.048984"
+    },
+    {
+      "english": "Do you make cinnamon sugar donuts?",
+      "czech": "Děláte skořicové koblihy?",
+      "transliteration": "DELáte Skořicové KOBlihy?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-01T19:29:07.048984"
     }
   ],
-  "last_updated": "2026-11-30T11:46:48.426089"
+  "last_updated": "2026-12-01T19:29:07.048984"
 }

@@ -683,7 +683,39 @@
     {
       "category": "Asking for Directions",
       "date": "2026-11-30"
+    },
+    {
+      "category": "Strength",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Friendship",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Self Improvement",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Balance",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Coffee Shop & Bakery",
+      "date": "2026-12-01"
     }
   ],
-  "last_updated": "2026-11-30T11:46:48.444230"
+  "last_updated": "2026-12-01T19:29:07.068111"
 }
