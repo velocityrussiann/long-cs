@@ -26951,7 +26951,399 @@
       "transliteration": "Jsem do VÝplaty na MIzině, jen ABYS věděl.",
       "category": "Common Native Slang",
       "generated_at": "2026-12-04T03:21:24.910620"
+    },
+    {
+      "english": "Today I level up, calmly",
+      "czech": "Dnes se posouvám dál, v klidu.",
+      "transliteration": "DNES se posouvam DAL, v klidu.",
+      "category": "Growth",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "I’m expanding my comfort zone",
+      "czech": "Rozšiřuju svou zónu komfortu krok za krokem.",
+      "transliteration": "RozsirUju svou ZONU KOMFORTU krok ZA krokem.",
+      "category": "Growth",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "One good decision changes everything",
+      "czech": "Jedno dobré rozhodnutí všechno posune.",
+      "transliteration": "JEDNO DOBRE rozhodnuti vsechno posune.",
+      "category": "Growth",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "I notice progress in my routines",
+      "czech": "V mých každodenních rituálech vidím pokrok.",
+      "transliteration": "V mych kazdodennich rITUalech vidiM poKROK.",
+      "category": "Growth",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "My confidence grows when I act",
+      "czech": "Když jedná, roste moje jistota.",
+      "transliteration": "KDYZ jedNA, roste MOje jisTOTA.",
+      "category": "Growth",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "I learn by doing, not waiting",
+      "czech": "Učím se tím, že to zkouším, ne čekáním.",
+      "transliteration": "UCim se tiM, zE to ZKOUsim, ne Cekanim.",
+      "category": "Growth",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Small improvements feel surprisingly powerful",
+      "czech": "Malá zlepšení mají překvapivě velký dopad.",
+      "transliteration": "MAla zLEPsenI maji preKVApive VELky dopad.",
+      "category": "Growth",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "How do I pay with cash?",
+      "czech": "Jak zaplatím hotově, prosím?",
+      "transliteration": "Jak zaplatím HOTOVĚ, prosím?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Is there a fare inspector today?",
+      "czech": "Bude dneska kontrola jízdenek?",
+      "transliteration": "Bude DNESKA kontrola JÍZDENEK?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Do I need change for tickets?",
+      "czech": "Můžu platit bez drobných?",
+      "transliteration": "Můžu platit BEZ DROBNÝCH?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Can I take my dog on board?",
+      "czech": "Můžu vzít psa do tramvaje?",
+      "transliteration": "Můžu vzít PSA do TRAMVAJE?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Is there space for a stroller?",
+      "czech": "Kam si dám kočárek, prosím?",
+      "transliteration": "Kam si DÁM KOČÁREK, prosím?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Does this bus have luggage racks?",
+      "czech": "Je tady místo na zavazadla?",
+      "transliteration": "Je TADY místo na ZAVAZADLA?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "What stop is next after this?",
+      "czech": "Jaká je další zastávka?",
+      "transliteration": "Jaká je DALŠÍ zastávka?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Do you have drop-in classes?",
+      "czech": "Můžu přijít na jednu lekci bez registrace?",
+      "transliteration": "Muzhu prijit na jednu lekci bez registrace?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Where’s the yoga studio entrance?",
+      "czech": "Kde je vchod do jógového studia?",
+      "transliteration": "Kde je vchod do jogoveho studia?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Can I book a massage today?",
+      "czech": "Můžu si dnes objednat masáž?",
+      "transliteration": "Muzhu si dnes objednat masáž?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Is this machine safe for beginners?",
+      "czech": "Je tahle posilovací věc vhodná pro začátečníky?",
+      "transliteration": "Je tahle posilovaci vec vhodna pro zacatecniky?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Do you have free weights here?",
+      "czech": "Máte tady volné činky?",
+      "transliteration": "Mate tady volne cinky?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "I need help with my breathing",
+      "czech": "Potřebuju poradit s dýcháním při cvičení.",
+      "transliteration": "Potrebujzhu poradit s dychanim pri cviceni.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "What time is morning spin class?",
+      "czech": "Kdy začíná dopolední spin lekce?",
+      "transliteration": "Kdy zaciná dopoledni spin lekce?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "I call it a reset, not failure.",
+      "czech": "Říkám tomu reset, ne selhání.",
+      "transliteration": "RikAm tomu reset, ne selhAni.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "I wear confidence like a jacket today.",
+      "czech": "Dnes si oblékám sebevědomí jako kabát.",
+      "transliteration": "Dnes si obLékAm sebevědomí jako kabát.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "I write the tiniest next step.",
+      "czech": "Napíšu nejmenší možný další krok.",
+      "transliteration": "Na píšu nejmenší moZnY dalŠí krok.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "A short walk turns thoughts friendly.",
+      "czech": "Krátká procházka zjemní moje myšlenky.",
+      "transliteration": "KrAtkA procházka zjemnÍ moje myšlenky.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "I trade worry for one doable action.",
+      "czech": "Vyměním starosti za jednu proveditelnou věc.",
+      "transliteration": "Vyměním starosti za jednu provedITelnou věc.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "I save ideas by speaking them out loud.",
+      "czech": "Nápady si zachytím tak, že je nahlas řeknu.",
+      "transliteration": "Nápady si zachytÍm tak, že je nahlas řeknu.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "I set a two minute timer, go.",
+      "czech": "Nastavím si dvouminutový budík, jdu na to.",
+      "transliteration": "Nastavím si dvouminutový budík, jdu na to.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Your kindness always stops my worries",
+      "czech": "Tvoje laskavost mi vždycky vezme starosti",
+      "transliteration": "Toje LASKAVOST mi vzdycky VZME starosti",
+      "category": "Love",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Stay with me, even quietly",
+      "czech": "Zůstaň se mnou, i když jen tiše",
+      "transliteration": "ZUSŤAŇ se MNOU, i kdyZ jen TIŠE",
+      "category": "Love",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "I love your mind, not just looks",
+      "czech": "Miluju tvoje myšlení, ne jen vzhled",
+      "transliteration": "MIluju TOJE mysleni, ne jen VZHLED",
+      "category": "Love",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "I’m yours, body and soul tonight",
+      "czech": "Dnes večer patřím tobě, celým srdcem",
+      "transliteration": "Dnes VECER PATŘÍM TOBĚ, ceLÝM Srdcem",
+      "category": "Love",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Hold me, I need your warmth",
+      "czech": "Objímá mě, potřebuju tvé teplo",
+      "transliteration": "OBJÍMA mě, POtřebuju tve TEplo",
+      "category": "Love",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "You make my heart choose brave",
+      "czech": "Dáváš mému srdci odvahu",
+      "transliteration": "DÁVÁŠ miemU SRdci ODvahu",
+      "category": "Love",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "I want to grow old with you",
+      "czech": "Chci s tebou stárnout, krok za krokem",
+      "transliteration": "CHCI s teBOU STARnout, krok ZA krokem",
+      "category": "Love",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Where do I pay my bill here?",
+      "czech": "Kde tady zaplatím tu fakturu?",
+      "transliteration": "Kde tady zaplatim tu fakturu?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Can I change my account address?",
+      "czech": "Můžu změnit adresu na účtu?",
+      "transliteration": "Muzˇu zmenit adresu na uctu?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "I want to stop an automatic transfer.",
+      "czech": "Chci zrušit automatickou platbu.",
+      "transliteration": "Chci zrusit automatickou platbu.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "How long will this international transfer take?",
+      "czech": "Za jak dlouho dojde mezinárodní převod?",
+      "transliteration": "Za jak dlouho dojde mezinarodni prevod?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Can you explain my fees on this?",
+      "czech": "Můžete mi vysvětlit poplatky za tohle?",
+      "transliteration": "Mozˇete mi vysvetlit poplatky za tohle?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "I need a temporary card for travel.",
+      "czech": "Potřebuji dočasnou kartu na cesty.",
+      "transliteration": "Potrebˇuji docˇasnou kartu na cesty.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Is there a limit for cash withdrawals?",
+      "czech": "Jaký je limit výběru hotovosti?",
+      "transliteration": "Jaký je limit vyberu hotovosti?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Can I pay with card or cash?",
+      "czech": "Můžu platit kartou, nebo hotově?",
+      "transliteration": "Mužu platit karTOU, neBo hOTOVĚ?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Do you accept contactless payments?",
+      "czech": "Berete bezkontaktní platby?",
+      "transliteration": "BeRete beZkonTAKtní PLATby?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Is VAT included in the price?",
+      "czech": "Je v ceně DPH?",
+      "transliteration": "Je v ceNĚ DPH?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Do I need to activate any offer?",
+      "czech": "Musím tu slevu nějak aktivovat?",
+      "transliteration": "MU siM tu sLevu něJaK aKTiVovat?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "How much is the express delivery?",
+      "czech": "Kolik stojí expresní doprava?",
+      "transliteration": "KOlik STOjí exPREsní doPRAVA?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Can I see the full shipping cost?",
+      "czech": "Můžete mi ukázat celkové poštovné?",
+      "transliteration": "MužeTE mi uKÁZat ceLKoVÉ poSTOVNÉ?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Is there a cheaper larger size?",
+      "czech": "Není ta větší velikost levnější?",
+      "transliteration": "NĚní ta VĚTŠí veLikost LEVnější?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "I trust the process, step by step.",
+      "czech": "Věřím procesu, krok za krokem.",
+      "transliteration": "Verim PROCESU, krok za KROKEM.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Today, I choose brave honesty.",
+      "czech": "Dnes volím statečnou upřímnost.",
+      "transliteration": "Dnes VOLIM statečnou UPŘIMNOST.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "I forgive myself for being human.",
+      "czech": "Odpouštím si, že jsem jen člověk.",
+      "transliteration": "ODPOUSTIM si, ze jsem JEN clovek.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "Let your pace be kind, not fast.",
+      "czech": "Buď k sobě laskavý, ne rychlý.",
+      "transliteration": "BUĎ k SOBĚ laskavý, ne RYCHLÝ.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "I water one dream, today.",
+      "czech": "Zalévám jeden sen, dnes.",
+      "transliteration": "ZALEVAM jeden SEN, dnes.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "My worry can wait in the background.",
+      "czech": "Moje starosti mohou chvíli počkat.",
+      "transliteration": "MOJE STAROSTI mohou CHVILI POCKAT.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-05T10:51:56.832455"
+    },
+    {
+      "english": "I turn criticism into clear next steps.",
+      "czech": "Z promyšlené kritiky beru jasné kroky.",
+      "transliteration": "Z PROMYŠLENE KRITIKY beru JASNE kroky.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-05T10:51:56.832455"
     }
   ],
-  "last_updated": "2026-12-04T03:21:24.910620"
+  "last_updated": "2026-12-05T10:51:56.832455"
 }
