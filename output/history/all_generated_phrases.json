@@ -28127,7 +28127,399 @@
       "transliteration": "I neúSPECH mě MOHĚ nasměroVAT JINAM.",
       "category": "Hope",
       "generated_at": "2026-12-07T11:43:31.431931"
+    },
+    {
+      "english": "I keep showing up, even late.",
+      "czech": "Stále se ukazuju, i když jsem pozdě.",
+      "transliteration": "stalE se ukazuju, i kdyz jsem pozdnE",
+      "category": "Perseverance",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "I do it anyway, one step.",
+      "czech": "Udělám to i tak, krok po kroku.",
+      "transliteration": "udElám to i tak, krok po kroku",
+      "category": "Perseverance",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "When I fail, I learn fast.",
+      "czech": "Když selžu, rychle se učím.",
+      "transliteration": "kdyz selžu, rychle se ucím",
+      "category": "Perseverance",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "I stay steady when motivation fades.",
+      "czech": "Držím tempo, i když motivace slábne.",
+      "transliteration": "drzim tempO, i kdyz motivace slábne",
+      "category": "Perseverance",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "I don’t negotiate with quitting.",
+      "czech": "S vzdáváním se nevyjednává.",
+      "transliteration": "s vzdávánim se nevyjednává",
+      "category": "Perseverance",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Today, I finish what I started.",
+      "czech": "Dnes dokončím, co jsem začal.",
+      "transliteration": "dnes dokoncím, co jsem zacAl",
+      "category": "Perseverance",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "I split the task, then continue.",
+      "czech": "Rozdělím to na části, a pokračuju.",
+      "transliteration": "rozdelím to na casTI, a pokracUju",
+      "category": "Perseverance",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "I can be nervous and still go.",
+      "czech": "Můžu být nervózní a přesto jít.",
+      "transliteration": "Mu-žu být NE-rvo-zní a pře-sto JÍT.",
+      "category": "Courage",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Tell the truth, then take the hit.",
+      "czech": "Řeknu pravdu a pak to vezmu na sebe.",
+      "transliteration": "Řek-nu PRA-vdu a pak to VE-zmu na SE-be.",
+      "category": "Courage",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "I ask the obvious question today.",
+      "czech": "Dnes se zeptám na tu nejjednodušší věc.",
+      "transliteration": "Dnes se ZEP-tám na tu nej-JED-no-du-šší VĚC.",
+      "category": "Courage",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "I will stop pretending I’m fine.",
+      "czech": "Přestanu předstírat, že mi je dobře.",
+      "transliteration": "PŘE-sta-nu před-STÍ-rat, že mi je DO-bře.",
+      "category": "Courage",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "I set boundaries, even if awkward.",
+      "czech": "Nastavím hranice, i když je to trapné.",
+      "transliteration": "NA-sta-vím HRA-ni-ce, i když je to TRAP-né.",
+      "category": "Courage",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "I speak up when it matters.",
+      "czech": "Ozvu se, když na tom záleží.",
+      "transliteration": "OZ-vu se, když na TOM zá-le-ží.",
+      "category": "Courage",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "I don’t need permission to try.",
+      "czech": "Nepotřebuju svolení, abych zkusil.",
+      "transliteration": "NE-po-tře-bu-ju SVOL-e-ní, a-by-ch zku-SIL.",
+      "category": "Courage",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Do you want to grab coffee soon?",
+      "czech": "Chceš si brzy dát kávu, nebo čaj?",
+      "transliteration": "Chceš si BRZY dát KÁvu, NEbo čaj?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Your eyes say more than words.",
+      "czech": "Tvoje oči říkají víc než slova.",
+      "transliteration": "TOvoje OCǏ říkájí VÍc než SLOva.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "I’m free tomorrow evening, are you?",
+      "czech": "Zítra večer jsem volný, a ty?",
+      "transliteration": "ZÍtra VEčer jsem VOlný, a ty?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Let’s trade a real kiss tonight.",
+      "czech": "Dáme si dneska opravdový polibek.",
+      "transliteration": "DÁme si dneska OPRAvDOVý polÍbek.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "I love how we laugh together.",
+      "czech": "Miluju, jak se s tebou umíme smát.",
+      "transliteration": "MIluju, jak se s tebou UMíme smát.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "What’s something you’re excited about?",
+      "czech": "Na čem teď nejvíc ulítáváš?",
+      "transliteration": "Na čem ted NEJvíc uLÍtáváš?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "I want to impress you, honestly.",
+      "czech": "Chci tě potěšit, vážně.",
+      "transliteration": "CHci tě POtěšit, VÁžně.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Feel your breath at the back of throat.",
+      "czech": "Cítíte dech v zadní části hrdla.",
+      "transliteration": "Tsítejte dekh v zadní čás-ti hr-dla.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Relax your eyebrows, just for one moment.",
+      "czech": "Uvolněte obočí, jen na chvíli.",
+      "transliteration": "U-vol-něte o-bo-čí, jen na chvil-i.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Notice your tongue, resting quietly.",
+      "czech": "Vnímejte jazyk, jak tiše odpočívá.",
+      "transliteration": "Vní-mejte ja-zik, ja-k tiše od-po-čí-vá.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Soften your belly, breathe into it.",
+      "czech": "Uvolněte břicho, dýchejte do něj.",
+      "transliteration": "U-vol-něte bři-cho, dý-chaejte do něj.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Name three things you can see.",
+      "czech": "Zkuste vyjmenovat tři věci, které vidíte.",
+      "transliteration": "Zkus-te vy-me-novat tři vě-ci, kte-ré vi-dí-te.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Notice the temperature on your skin.",
+      "czech": "Vnímejte, jaká je teplota na vaší kůži.",
+      "transliteration": "Vní-mejte, ja-ká je te-pló-ta na vaší ků-ži.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Listen for one small pattern of sound.",
+      "czech": "Poslouchejte jeden drobný zvukový rytmus.",
+      "transliteration": "Po-slou-chejte je-den drob-ný zvu-ko-vý ryt-mus.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "I’m lucky to have you",
+      "czech": "Mám štěstí, že tě mám",
+      "transliteration": "Mam sTĚstí, ze te mam",
+      "category": "Friendship",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "You make life feel lighter",
+      "czech": "Děláš mi život lehčí",
+      "transliteration": "Delas mi ZIVot leHCI",
+      "category": "Friendship",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Let’s be each other’s home",
+      "czech": "Buďme si navzájem domov",
+      "transliteration": "Buďme si nAvzajem domov",
+      "category": "Friendship",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "I appreciate your kind honesty",
+      "czech": "Oceňuju tvoji laskavou upřímnost",
+      "transliteration": "oCENuju tvoji laskavou uprzimnost",
+      "category": "Friendship",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Call me, I’ll pick up",
+      "czech": "Zavolej, zvednu to",
+      "transliteration": "Zavolej, ZVEDnu to",
+      "category": "Friendship",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "We’ve got a real bond",
+      "czech": "Máme mezi sebou opravdové pouto",
+      "transliteration": "MaMe mezi seBou oPravdove POuťo",
+      "category": "Friendship",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "You remind me to breathe",
+      "czech": "Připomínáš mi dýchat",
+      "transliteration": "priPOMiNas mi DYchat",
+      "category": "Friendship",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Can I get a small espresso?",
+      "czech": "Můžu si dát malý espresso?",
+      "transliteration": "Mužu si dát malý espresso?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Do you have cinnamon rolls vegan?",
+      "czech": "Míváte veganské skořicové rolky?",
+      "transliteration": "Míváte veganské skořicové rolky?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Is the hazelnut cake moist?",
+      "czech": "Je lískový dort pěkně vláčný?",
+      "transliteration": "Je lískový dort pěkně vláčný?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "What’s the fastest warm pastry?",
+      "czech": "Které pečivo je teď nejteplejší?",
+      "transliteration": "Které pečivo je teď nejteplejší?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Do you bake croissants fresh daily?",
+      "czech": "Pečete croissanty každý den čerstvé?",
+      "transliteration": "Pečete croissanty každý den čerstvé?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Could I see the bread display?",
+      "czech": "Můžu si prohlédnout pult s pečivem?",
+      "transliteration": "Mužu si prohlédnout pult s pečivem?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Any berry tarts today?",
+      "czech": "Máte dnes bobulové koláčky?",
+      "transliteration": "Máte dnes bobulové koláčky?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "I start small, and I stay.",
+      "czech": "Začnu malinko, a vydržím.",
+      "transliteration": "Zacnu MALINKO, a vydrzim.",
+      "category": "Strength",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "I don’t need motivation to act.",
+      "czech": "Nepotřebuju motivaci, abych jednal.",
+      "transliteration": "NEpotrebuju motivaci, abych JEDNAL.",
+      "category": "Strength",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "I steady myself, then move forward.",
+      "czech": "Uklidním se, a jdu dál.",
+      "transliteration": "UKlidnim se, a jdu DAL.",
+      "category": "Strength",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "My strength is consistent, not dramatic.",
+      "czech": "Moje síla je spíš stálá než dramatická.",
+      "transliteration": "MOje sila je spis STALA nez DRAmaticka.",
+      "category": "Strength",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "I choose limits I can keep.",
+      "czech": "Volím si hranice, které zvládnu držet.",
+      "transliteration": "Volim si HRANICE, ktere zvladnu DŔZET.",
+      "category": "Strength",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "When I wobble, I reset.",
+      "czech": "Když se zakymácím, znovu se srovnám.",
+      "transliteration": "KDYz se ZAKymacim, znovu se SROVNAM.",
+      "category": "Strength",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "I calm my face, stay in control.",
+      "czech": "Uklidním obličej, držím kontrolu.",
+      "transliteration": "UKlidnim OBliCej, DRZIM kontrolu.",
+      "category": "Strength",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Pick one thing to finish today.",
+      "czech": "Vyber si jednu věc, kterou dnes dokončíš.",
+      "transliteration": "Vyber si JEDNU věc, kteRou DNES dokončíš.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Build confidence with small brave reps.",
+      "czech": "Buduj si sebevědomí malými statečnými pokusy.",
+      "transliteration": "Buďuj si SEBevědomí MALými STATEčnými pokusy.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Make a brain-dump, then plan one step.",
+      "czech": "Udělej si brain dump, pak naplánuj jeden krok.",
+      "transliteration": "Udělej si brain dump, pak naplánuj jeDEN krok.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Stop scrolling, start shaping your day.",
+      "czech": "Přestaň scrollovat, začni tvarovat svůj den.",
+      "transliteration": "Přestaň SCROllovat, začni TVARovat svůj den.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Let discomfort teach you, not punish you.",
+      "czech": "Nech nepohodlí učit, ne trestat.",
+      "transliteration": "Nech nePOHODlí učit, ne trestat.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Choose one value, act on it.",
+      "czech": "Vyber si jednu hodnotu a jednej podle ní.",
+      "transliteration": "Vyber si jeDNOU hodnoTU a jednej podle ní.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-08T13:23:23.023477"
+    },
+    {
+      "english": "Turn chores into a timed two-minute sprint.",
+      "czech": "Proměň domácí práce v dvouminutové sprinty.",
+      "transliteration": "ProMĚň domácí PRAce v dvaMINUtoVE sprinty.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-08T13:23:23.023477"
     }
   ],
-  "last_updated": "2026-12-07T11:43:31.431931"
+  "last_updated": "2026-12-08T13:23:23.023477"
 }
