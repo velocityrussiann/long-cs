@@ -28911,7 +28911,399 @@
       "transliteration": "Dovolujem si, aby dalsi krok byl maly.",
       "category": "Inner Peace",
       "generated_at": "2026-12-09T15:00:35.144094"
+    },
+    {
+      "english": "What do you suggest for lunch?",
+      "czech": "Co byste doporučil na oběd, prosím?",
+      "transliteration": "Co byste doporUCil na obĚd, proSÍm?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "Can I get a to-go box?",
+      "czech": "Můžu dostat jídlo s sebou, prosím?",
+      "transliteration": "Můžu doSTAt JÍdlo s seBOU, proSÍm?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "How long is the wait, roughly?",
+      "czech": "Přibližně za jak dlouho to bude hotové?",
+      "transliteration": "PŘiBlÍŽně za jaK DLOUho to buDE hoTOvÉ?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "I’d like the dish without sauce.",
+      "czech": "Dal by se ten pokrm bez omáčky?",
+      "transliteration": "DAL by se ten poKRM bez OMÁČky?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "Do you have any house-made desserts?",
+      "czech": "Máte nějaké domácí dezerty?",
+      "transliteration": "Máte něJaKÉ DOmaCÍ deZERTy?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "Could I get a smaller side salad?",
+      "czech": "Můžu si dát menší salát jako přílohu?",
+      "transliteration": "Můžu si dát MENšÍ saLÁT jaKo PŘIlohu?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "What drinks are popular here?",
+      "czech": "Jaké nápoje se tady nejvíc pijí?",
+      "transliteration": "JaKÉ NÁpoje se taDY nejVÍC PIjí?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "I’ll do it, then rest guilt-free.",
+      "czech": "Udělám to, a pak si odpočinu bez výčitek.",
+      "transliteration": "Udělám to, a pak si odpočinú bez výčitek.",
+      "category": "Motivation",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "I break the task into breaths.",
+      "czech": "Rozdělím tu práci na malé dechy a kroky.",
+      "transliteration": "Rozdělím tu práci na malé dechy a kroky.",
+      "category": "Motivation",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "New rule, start with one question.",
+      "czech": "Nové pravidlo, začnu jednou otázkou.",
+      "transliteration": "Nové pravidlo, začnu jednou otázkou.",
+      "category": "Motivation",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "What’s the smallest step right now?",
+      "czech": "Jaký je teď ten nejmenší krok?",
+      "transliteration": "Jaký je teď ten nejmenší krok?",
+      "category": "Motivation",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "I’ll aim for steady, not heroic.",
+      "czech": "Budu mířit na stálost, ne na hrdinství.",
+      "transliteration": "Budu mířit na stálost, ne na hrdinství.",
+      "category": "Motivation",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "I only need to begin, not finish.",
+      "czech": "Stačí jen začít, dojet můžu pak.",
+      "transliteration": "Stačí jen začít, dojet můžu pak.",
+      "category": "Motivation",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "I set a 10-minute warm start.",
+      "czech": "Dám si deset minut na rozehřátí.",
+      "transliteration": "Dám si deset minut na rozehřátí.",
+      "category": "Motivation",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "I need to submit my report",
+      "czech": "Potřebuji odevzdat svou zprávu",
+      "transliteration": "PotRebuji odeVZdat svoji zpravu",
+      "category": "Work & Office",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "What time does the office open?",
+      "czech": "V kolik hodin se otevírá kancelář?",
+      "transliteration": "V kolik hoDIN se otevírá kancelář",
+      "category": "Work & Office",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "Can you help me log in?",
+      "czech": "Můžete mi pomoct s přihlášením?",
+      "transliteration": "Muzete mi pomoc s priHLAšením",
+      "category": "Work & Office",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "Where is the file cabinet?",
+      "czech": "Kde najdu kartotéku?",
+      "transliteration": "Kde naJDU KARtoteku",
+      "category": "Work & Office",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "I forgot my passcode again",
+      "czech": "Zase jsem zapomněl přístupový kód",
+      "transliteration": "Zase jsem zaPOMnel priSTUpoVy kod",
+      "category": "Work & Office",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "Please print two copies for me",
+      "czech": "Prosím, vytiskněte mi dvě kopie",
+      "transliteration": "Prosim vyTISKnete mi dve koPIe",
+      "category": "Work & Office",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "Could you OCR this document?",
+      "czech": "Můžete udělat OCR z toho dokumentu?",
+      "transliteration": "MuZete udelat OCR z toho dokuMENTu",
+      "category": "Work & Office",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "Thanks for being so considerate.",
+      "czech": "Děkuju, že jsi tak ohleduplný.",
+      "transliteration": "Deh-ku-ju, ze jsi tak OH-le-dupl-ný.",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "You made it easier for me.",
+      "czech": "Ulehčil jsi mi to.",
+      "transliteration": "U-leh-čil jsis to.",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "I felt welcome the moment you smiled.",
+      "czech": "Byl",
+      "transliteration": "Byl/a jsem VI-ta-ný/á hned, jak jsi se usmál/a.",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "I noticed you checked in on me.",
+      "czech": "Všiml",
+      "transliteration": "Vši-mil/a jsem si, ze ses mi o-zval/a.",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "You speak kindly, it really matters.",
+      "czech": "Laskavě mluvíš, opravdu na tom záleží.",
+      "transliteration": "LASKa-ve Mlu-víš, O-prav-du na tom Zá-le-ží.",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "That small gesture helped a lot.",
+      "czech": "Ta drobnost hodně pomohla.",
+      "transliteration": "Ta DROB-nost hod-ně po-moH-la.",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "You offered help without making it awkward.",
+      "czech": "Pomohl",
+      "transliteration": "Po-mo-hl/a jsi, a-niž by to by-lo TRAP-né.",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "I thank myself for showing up",
+      "czech": "Poděkuju sama sobě, že jsem se ukázala",
+      "transliteration": "Poděkuju SAMA sobě, že jsem se UKÁZALA",
+      "category": "Happiness",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "Today, I let worry pass by",
+      "czech": "Dnes nechám starosti odejít",
+      "transliteration": "Dnes nechám STAROSTI odeJÍT",
+      "category": "Happiness",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "I set a tiny boundary, gently",
+      "czech": "Nastavím si malou hranici, jemně",
+      "transliteration": "Nastavím si MALOU hranici, JEMNĚ",
+      "category": "Happiness",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "I hug someone, even briefly",
+      "czech": "Dám si obejmutí, i jen na chvíli",
+      "transliteration": "Dám si OBĚJMUTÍ, i jen na CHVÍLI",
+      "category": "Happiness",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "I drink water, then smile",
+      "czech": "Napiju se vody a usměju se",
+      "transliteration": "NAPiju se VOdy a USMĚJU se",
+      "category": "Happiness",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "I cook with music, not rush",
+      "czech": "Vařím s hudbou, bez spěchu",
+      "transliteration": "VÁŘÍM s hudbou, bez SPĚCHU",
+      "category": "Happiness",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "I notice kindness in strangers today",
+      "czech": "Dnes si všímám laskavosti u cizích lidí",
+      "transliteration": "Dnes si VŠÍMÁM LASKAVOSTI u CIzích LÍDÍ",
+      "category": "Happiness",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "I’ll let you think, no rush",
+      "czech": "Nechám vás chvíli přemýšlet, bez spěchu.",
+      "transliteration": "Necham vas chvili premyslet, bez spechu.",
+      "category": "Patience",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "Take it step by step, please",
+      "czech": "Zvládneme to krok po kroku, prosím.",
+      "transliteration": "Zvladneme to krok po kroku, prosim.",
+      "category": "Patience",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "Please repeat that slowly for me",
+      "czech": "Prosím, zopakujte to pomalu, potřebuji to.",
+      "transliteration": "Prosim, zopakujte to pomalu, potrebuji to.",
+      "category": "Patience",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "I’m listening, take your time",
+      "czech": "Poslouchám vás, dejte si na to čas.",
+      "transliteration": "Posloucham vas, dejte si na to cas.",
+      "category": "Patience",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "Let’s breathe and restart gently",
+      "czech": "Uklidníme se, nadýchneme a začneme znovu jemně.",
+      "transliteration": "Uklidnime se, nadchneme a zacneme znovu jemne.",
+      "category": "Patience",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "No need to answer right now",
+      "czech": "Nemusíte odpovědět hned teď.",
+      "transliteration": "Nemusite odpovedet hned ted.",
+      "category": "Patience",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "I can wait for the next minute",
+      "czech": "Počkejme ještě chvilku, klidně.",
+      "transliteration": "Pockejme jeste chvilku, klidne.",
+      "category": "Patience",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "I can’t breathe, please help",
+      "czech": "Nemůžu dýchat, prosím pomozte",
+      "transliteration": "Nemuzhu dychat, prosim pomozte",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "Call an ambulance for breathing problems",
+      "czech": "Zavolejte sanitku kvůli dýchacím potížím",
+      "transliteration": "Zavolejte sanitku kvuli dychacim potizim",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "Turn them onto their other side",
+      "czech": "Otočte je na druhý bok",
+      "transliteration": "Otoc te je na druhy bok",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "Loosen tight clothes around the neck",
+      "czech": "Uvolněte těsný límec u krku",
+      "transliteration": "Uvolnete tesny limec u krku",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "Are they responding to you?",
+      "czech": "Reagují na vás?",
+      "transliteration": "Reaguji na vas?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "Check for severe bleeding in legs",
+      "czech": "Zkontrolujte silné krvácení na noze",
+      "transliteration": "Zkontrolujte silne krvaceni na noze",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "Keep the head level and supported",
+      "czech": "Držte hlavu v rovině a podepřete ji",
+      "transliteration": "Drzte hlavu v rovine a podeprete ji",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "Let s lock a final date",
+      "czech": "Pojďme si zafixovat finální datum",
+      "transliteration": "POJdme si zafIXovat FI-nál-ní DA-tum",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "What are the key milestones?",
+      "czech": "Jaká jsou klíčová milníky",
+      "transliteration": "JA-ká jsou KLÍ-čo-vá mil-NÍ-ky",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "We should budget time for delays",
+      "czech": "Měli bychom počítat s rezervou na zpoždění",
+      "transliteration": "MĚ-li bychom PO-čí-tat s REZ-er-vou na zpoŽDĚ-ní",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "Can we choose the best route?",
+      "czech": "Můžeme vybrat nejlepší trasu",
+      "transliteration": "MŮ-že-me vy-BRAT NEJ-lep-ší TRA-su",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "Let s assign one owner per task",
+      "czech": "Přiřaďme ke každému úkolu jednoho odpovědného",
+      "transliteration": "PŘI-řaď-me k a-KA-dé-mu Ú-ko-lu JE-dno-ho OD-po-věd-né-ho",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "I ll send a summary after this",
+      "czech": "Pošlu po tomhle krátké shrnutí",
+      "transliteration": "PO-šlu po TOH-le krát-ké SHRNU-tí",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T16:58:59.443183"
+    },
+    {
+      "english": "What s the next step after that?",
+      "czech": "Jaký je další krok potom",
+      "transliteration": "JA-ký je DAL-ší krok PO-tom",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T16:58:59.443183"
     }
   ],
-  "last_updated": "2026-12-09T15:00:35.144094"
+  "last_updated": "2026-12-10T16:58:59.443183"
 }
