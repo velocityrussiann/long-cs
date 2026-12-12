@@ -1003,7 +1003,39 @@
     {
       "category": "Shopping & Prices",
       "date": "2026-12-11"
+    },
+    {
+      "category": "Banking & Money",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Positive Life",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Daily Routine",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Meeting People & Greetings",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Success",
+      "date": "2026-12-12"
     }
   ],
-  "last_updated": "2026-12-11T18:20:21.581320"
+  "last_updated": "2026-12-12T17:00:18.360032"
 }
