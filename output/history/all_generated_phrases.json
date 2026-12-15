@@ -30871,7 +30871,399 @@
       "transliteration": "TVO- j daL-ší VOL-ba je TVÁ SI-la.",
       "category": "Self Improvement",
       "generated_at": "2026-12-14T17:35:38.741476"
+    },
+    {
+      "english": "Do you have oat-free options today?",
+      "czech": "Míváte dnes nějaké bez ovsa?",
+      "transliteration": "Míváte dnes nějaké bez ovsa?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "Is the bread fresh from morning?",
+      "czech": "Je ten chléb čerstvý z rána?",
+      "transliteration": "Je ten chléb čerstvý z rána?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "Can I get a small tasting please?",
+      "czech": "Můžu si dát ochutnávku, prosím?",
+      "transliteration": "Můžu si dát ochutnávku, prosím?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "What pastries contain nuts, today?",
+      "czech": "Které zákusky dnes obsahují ořechy?",
+      "transliteration": "Které zákusky dnes obsahují ořechy?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "Is there a savory muffin option?",
+      "czech": "Máte dnes i slaný muffin?",
+      "transliteration": "Máte dnes i slaný muffin?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "Can I have it without sugar?",
+      "czech": "Dáte mi to prosím bez cukru?",
+      "transliteration": "Dáte mi to prosím bez cukru?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "Do you sell whole loaves to go?",
+      "czech": "Prodáváte celé bochníky s sebou?",
+      "transliteration": "Prodáváte celé bochníky s sebou?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "Keep going, even if it s messy.",
+      "czech": "Pokračuj, i když je to zamotané.",
+      "transliteration": "Pokračuj, i když je to zAMOtané.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "Do the next tiny step now.",
+      "czech": "Udělám další malý krok hned teď.",
+      "transliteration": "UděLÁm další maLÝ krok hned TEď.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I show up, then I adjust.",
+      "czech": "Dojdu tam, pak se přizpůsobím.",
+      "transliteration": "DOjdu tam, pak se přizpŮsobím.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "If it s hard, I persist.",
+      "czech": "Když je to těžké, nevzdám to.",
+      "transliteration": "Když je to TĚžké, neVZDám to.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "One more minute, not forever.",
+      "czech": "Ještě jednu minutu, ne hned navždy.",
+      "transliteration": "JEště jeDNOU miNUTU, ne hned navždy.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I start again, without drama.",
+      "czech": "Začnu znovu, bez dramatu.",
+      "transliteration": "ZaČNU zNOVU, bez DRAMatu.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I finish, even if it s slow.",
+      "czech": "Dokončím to, i když to trvá pomalu.",
+      "transliteration": "DoKONČÍm to, i když to TRVÁ poMALU.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I feel hopeful, even with doubts.",
+      "czech": "Cítím naději, i když mám pochybnosti.",
+      "transliteration": "Cítím NAději, i když mám POchybnosti.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "That news made my stomach drop.",
+      "czech": "Ta zpráva mi srazila žaludek k zemi.",
+      "transliteration": "Ta ZPRÁva mi SRAzila ŽALudek k zeMI.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I’m uneasy about the silence.",
+      "czech": "Mám nepříjemný pocit z toho ticha.",
+      "transliteration": "Mám nePŘÍjemný POcit z toho TIcha.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I feel relieved, but still watchful.",
+      "czech": "Mám úlevu, ale pořád zůstávám ve střehu.",
+      "transliteration": "Mám ÚLevu, ale POřád zůstávám ve STŘehu.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I’m jealous, and it bothers me.",
+      "czech": "Jsem trochu žárlivý, a vadí mi to.",
+      "transliteration": "Jsem troCHU ZÁrliVÝ, a VA dí mi to.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I feel inspired by your passion.",
+      "czech": "Jsi mě inspiroval, tou tvou energií.",
+      "transliteration": "Jsi mě inSPIroval, tou tvou ENergií.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I’m touched by your message.",
+      "czech": "Tvoje zpráva mě dojala.",
+      "transliteration": "Tvoje ZPRÁva mě DOjala.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I try new recipes on weekdays.",
+      "czech": "Ve všední dny zkouším nové recepty.",
+      "transliteration": "Ve všední dny zkousim nove recepty.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I spend weekends at flea markets.",
+      "czech": "O víkendech chodím na bleší trhy.",
+      "transliteration": "O vikendech chodim na blesi trhy.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I play badminton with friends after work.",
+      "czech": "Po práci si zahraju badminton s kamarády.",
+      "transliteration": "Po praci si zahraju badmintON s kamarady.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I host a casual game night next week.",
+      "czech": "Příští týden pořádám pohodovou herní noc.",
+      "transliteration": "Pristi tyden poraduju pohodovou herni noc.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I read one chapter before sleep.",
+      "czech": "Před spaním si čtu jednu kapitolu.",
+      "transliteration": "Pred spaním si ctu jednu kapitolu.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I go to the market for fruit.",
+      "czech": "Na trh chodím koupit čerstvé ovoce.",
+      "transliteration": "Na trh chodim koupit cerstve ovoce.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I’m learning basic carpentry projects.",
+      "czech": "Učím se základní truhlářské projekty.",
+      "transliteration": "Ucim se zakladni truhlarSKE projekty.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I can let go of the need to rush",
+      "czech": "Můžu pustit potřebu spěchat, teď hned.",
+      "transliteration": "Muzhu pustit potrebu spěchat, teď HNED.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I speak to myself with kindness",
+      "czech": "Mluvím na sebe laskavě, bez přísnosti.",
+      "transliteration": "Mluvím na SEBE laskavě, BEZ přísnosti.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I notice my body, and I'm here",
+      "czech": "Vnímám své tělo, a jsem tady.",
+      "transliteration": "Vnimam své TELO, a jsem TADY.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "This feeling will pass, too",
+      "czech": "I tohle pocity časem přejdou, slibuju si.",
+      "transliteration": "I TOHLE pocity časem přeJDOU, slibuju si.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I unclutter my mind, one thought at a time",
+      "czech": "Uklízím si v hlavě, krok po kroku.",
+      "transliteration": "Uklízím si v HAved, krok po kroku.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "My breath is my anchor point",
+      "czech": "Můj dech je můj kotvící bod, teď.",
+      "transliteration": "Můj DECH je můj KOTvící bod, TEĎ.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I can pause and start again",
+      "czech": "Můžu se zastavit, a začít znovu klidně.",
+      "transliteration": "Muzhu se ZASTAVIT, a začít ZNOVU KLIDNĚ.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I speak even when I'm unsure",
+      "czech": "Mluvím i když si nejsem jistý",
+      "transliteration": "MLUVÍM i když si nejsem JISTÝ/Á",
+      "category": "Confidence",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I choose confidence over perfection",
+      "czech": "Volím sebevědomí před dokonalostí",
+      "transliteration": "VOLÍM sebevědomí PŘED dokonalostí",
+      "category": "Confidence",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "My pace is allowed to be slower",
+      "czech": "Můj tempo může být i pomalejší",
+      "transliteration": "MŮJ tempo může být i POMALEJŠÍ",
+      "category": "Confidence",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I say what I mean, clearly",
+      "czech": "Řeknu to, co myslím, jasně",
+      "transliteration": "ŘEKNU to, co myslím, JASNĚ",
+      "category": "Confidence",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I can be quiet and still lead",
+      "czech": "Umím být potichu a přesto vést",
+      "transliteration": "UMÍM být POTICHU a přesto VÉST",
+      "category": "Confidence",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I pause, then I respond",
+      "czech": "Chvíli se zastavím, pak odpovím",
+      "transliteration": "CHVÍLI se ZASTAVÍM, pak odpovím",
+      "category": "Confidence",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "I own my questions, not my doubts",
+      "czech": "Mám své otázky, ne svoje pochybnosti",
+      "transliteration": "MÁM své OTÁZKY, ne svoje POCHYBNOSTI",
+      "category": "Confidence",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "Let’s play with a new angle today.",
+      "czech": "Pojďme si dnes pohrát s novým úhlem pohledu.",
+      "transliteration": "Pojďme si DNES pohrát s novým úhlem pohledu.",
+      "category": "Creativity",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "Change the order, watch it shift.",
+      "czech": "Změň pořadí, uvidíš ten rozdíl.",
+      "transliteration": "ZMĚŇ pořadí, uvidíš ten rozdíl.",
+      "category": "Creativity",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "Use constraints, but make them fun.",
+      "czech": "Dej si omezení, ale ať je to zábava.",
+      "transliteration": "Dej si omezení, ale ať je to ZÁBAVA.",
+      "category": "Creativity",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "Write it badly, then make it sing.",
+      "czech": "Napiš to nejdřív blbě, a pak ať to zpívá.",
+      "transliteration": "Napiš to nejdřív BLBĚ, a pak ať to zpívá.",
+      "category": "Creativity",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "Steal a feeling from a song.",
+      "czech": "Ukradni si pocit z jedné písničky.",
+      "transliteration": "Ukradni si POCIT z jedné písničky.",
+      "category": "Creativity",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "Make it smaller, then more bold.",
+      "czech": "Zmenši to, a pak to udělej odvážnější.",
+      "transliteration": "ZMENŠI to, a pak to udělej odvážnější.",
+      "category": "Creativity",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "Try describing it with verbs only.",
+      "czech": "Zkus to popsat jen slovesy.",
+      "transliteration": "Zkus to popsat jen SLOVESY.",
+      "category": "Creativity",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "Do you have rooms for families?",
+      "czech": "Máte rodinné pokoje, prosím?",
+      "transliteration": "Mate rodinne pokoje, prosim?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "Can I check availability for tonight?",
+      "czech": "Můžu si ověřit volný pokoj na dnešek?",
+      "transliteration": "Muzu si overit volny pokoj na dnešek?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "Is there a room with a view?",
+      "czech": "Máte pokoj s výhledem?",
+      "transliteration": "Mate pokoj s vyhledem?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "Do you have a smoke-free room?",
+      "czech": "Máte nekuřácký pokoj?",
+      "transliteration": "Mate nekuřacky pokoj?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "Can I have late breakfast tomorrow?",
+      "czech": "Můžu mít zítra pozdní snídani?",
+      "transliteration": "Muzu mit zitra pozdni snidani?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "Is there a kettle in the room?",
+      "czech": "Je na pokoji konvice na čaj nebo kávu?",
+      "transliteration": "Je na pokoji konvice na čaj nebo kavu?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-15T21:56:26.659922"
+    },
+    {
+      "english": "Where can I get drinking water?",
+      "czech": "Kde si můžu natočit pitnou vodu?",
+      "transliteration": "Kde si muzu natočit pitnou vodu?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-15T21:56:26.659922"
     }
   ],
-  "last_updated": "2026-12-14T17:35:38.741476"
+  "last_updated": "2026-12-15T21:56:26.659922"
 }
