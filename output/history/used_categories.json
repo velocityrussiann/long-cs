@@ -1163,7 +1163,39 @@
     {
       "category": "Emergency & Health",
       "date": "2026-12-16"
+    },
+    {
+      "category": "Kindness",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Growth",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Forgiveness",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Inspiration",
+      "date": "2026-12-17"
     }
   ],
-  "last_updated": "2026-12-16T13:34:02.434008"
+  "last_updated": "2026-12-17T08:33:24.051100"
 }
