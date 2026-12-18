@@ -32439,7 +32439,399 @@
       "transliteration": "JEště JEDnou si ZKONTROLuju čas VLAku",
       "category": "Daily Routine",
       "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "Where can I top up my card?",
+      "czech": "Kde si můžu dobít kartu, prosím?",
+      "transliteration": "Kde si muzu DOBIT kar-tu, pro-sim?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "Can I pay with bank transfer?",
+      "czech": "Můžu tu zaplatit bankovním převodem?",
+      "transliteration": "Muz-zu tu za-pla-tit BANKOVNIM prevodem?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "I need to check my IBAN, please.",
+      "czech": "Potřebuju si zkontrolovat svůj IBAN, prosím.",
+      "transliteration": "Po-tre-bu-ju si ZKONTROLOVAT svuj i-ban, pro-sim.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "How do I find my account number?",
+      "czech": "Kde najdu číslo účtu, prosím?",
+      "transliteration": "Kde naj-du CIS-lo uc-tu, pro-sim?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "What does this transaction charge me?",
+      "czech": "Co mi účtuje tahle transakce?",
+      "transliteration": "Co mi u-ctu-je TA-hle tran-sak-ce?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "Why is my card payment pending?",
+      "czech": "Proč je platba kartou pořád v čekání?",
+      "transliteration": "Pro-ch je PLAT-ba kar-tou PORAD v CEKANI?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "I need a cash withdrawal in euros.",
+      "czech": "Potřebuju vybrat hotovost v eurech.",
+      "transliteration": "Po-tre-bu-ju vyBRAT HO-to-vost V EU-rech.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "I start, then I keep going.",
+      "czech": "Začnu, a pak pokračuju dál.",
+      "transliteration": "ZACNU, a pak pokracujU dal",
+      "category": "Success",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "I ship it, even imperfectly.",
+      "czech": "Odešlu to, i když to není dokonalé.",
+      "transliteration": "ODESLU to, i kdyz to neni dokonalE",
+      "category": "Success",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "I choose effort over overthinking.",
+      "czech": "Volím úsilí před přemýšlením do hloubky.",
+      "transliteration": "VOLIM USILI pred premyslenim do hloubkY",
+      "category": "Success",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "Today I make progress visible.",
+      "czech": "Dnes udělám pokrok viditelný.",
+      "transliteration": "DNES Udelam pokrok VIDITELNY",
+      "category": "Success",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "I focus on controllable parts.",
+      "czech": "Zaměřím se na věci, které ovlivním.",
+      "transliteration": "ZAMERIM se na veci, ktere OVlIVNIM",
+      "category": "Success",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "I do the hard thing first.",
+      "czech": "Nejdřív udělám tu těžší věc.",
+      "transliteration": "NEJDŘIV udělAm tu TĚŽŠÍ vĚC",
+      "category": "Success",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "I learn, then I apply it.",
+      "czech": "Nejdřív se učím, pak to hned používám.",
+      "transliteration": "NEJDŘIV se UCIM, pak to HNED pouzIVAM",
+      "category": "Success",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "Grab your coat, we go outside soon",
+      "czech": "Popadni kabát, za chvilku jdeme ven",
+      "transliteration": "Popadni KABÁT, za CHVILKU jdeme VEN",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "I brought sparkling water for everyone",
+      "czech": "Přinesl jsem všem perlivou vodu",
+      "transliteration": "PRinesl jsem VŠEM perlivou VODU",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "Who wants to break the ice first?",
+      "czech": "Kdo chce první prolomit ledy?",
+      "transliteration": "Kdo CHCE PRVNÍ prolomit LEDY",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "Let’s do a round of hugs now",
+      "czech": "Dáme si teď kolečko objímání",
+      "transliteration": "DAME si TEĎ kolečko OJÍMÁNÍ",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "Save me a spot near the bar",
+      "czech": "Nech mi místo k baru, prosím",
+      "transliteration": "NECH mi MÍSTO k BARU, prosím",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "The snacks are already calling my name",
+      "czech": "Ty dobroty už na mě volají",
+      "transliteration": "TY DOBROTky už na MĚ VOLAJÍ",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "Next song, we sing at the top",
+      "czech": "Další písnička, zpíváme naplno",
+      "transliteration": "DALŠÍ PÍSNIČKA, ZPÍVÁME NAplno",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "Where’s the baggage cart station?",
+      "czech": "Kde je stanoviště vozíků na zavazadla?",
+      "transliteration": "KDE je stanoviště vozíků na ZAVazadla?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "Do I need to weigh my bag?",
+      "czech": "Musím si zavazadlo zvážit tady?",
+      "transliteration": "MUSÍM si ZAVazadlo zvážit TADY?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "Can I get help with my chair?",
+      "czech": "Můžete mi pomoct s vozíkem?",
+      "transliteration": "MŮŽete mi pomoct s VOZÍkem?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "I missed the gate announcement, sorry.",
+      "czech": "Omlouvám se, nestihl jsem oznámení u brány.",
+      "transliteration": "OMLOUVÁm se, NESTIHl jsem OZNÁmení u BRÁNY.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "Is there a lounge for priority passengers?",
+      "czech": "Je tu salonek pro cestující s přednostním odbavením?",
+      "transliteration": "Je tu SALOněk pro CESTUjící s PŘEDnostním ODBAVením?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "Can I check in for my return flight?",
+      "czech": "Můžu se odbavit i na zpáteční let?",
+      "transliteration": "MŮŽu se OD-BAVit i na ZPÁteční LET?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "How do I change seats on my booking?",
+      "czech": "Jak si můžu změnit sedadlo v rezervaci?",
+      "transliteration": "JAK si MŮžu změnit SEdadlo v reZErvaci?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "We burn incense at church services",
+      "czech": "V kostele pálí kadidlo, aby provonělo prostor",
+      "transliteration": "V kostele PALÍ kadidlo, aby PROvonělo prostor",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "Mothers bless toddlers with a kiss",
+      "czech": "Když je dítě malé, kmotřenka mu udělá křížek a políbí",
+      "transliteration": "Když je DÍTĚ malé, KMOTŘENKA mu UDĚLÁ křížek a POLÍBÍ",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "On St. Martin, geese are roasted",
+      "czech": "Na svatého Martina se peče husa a lidé se těší na první zimní chuť",
+      "transliteration": "Na svatého MARtina se PEČE husa a LIDÉ se TĚŠÍ na PRVNÍ zimní CHUŤ",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "In Advent we light candles weekly",
+      "czech": "Během adventu zapalujeme každý týden další svíčku na věnci",
+      "transliteration": "Během ADVENTU ZAPALUJEME každý TÝDEN další SVÍČKU na VĚnci",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "We make a wish at New Year",
+      "czech": "O půlnoci si přejeme a krátce si připijeme na šťastný rok",
+      "transliteration": "O půLNOCI si PŘEJEME a KRÁTKY si PŘIPIJEME na ŠŤASTNÝ rok",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "People braid ribbons for good luck",
+      "czech": "Na jaře si spleteme stuhy, aby nám držely štěstí",
+      "transliteration": "Na JARě si SPLETEME STUHY, aby nám DRŽELY štěstí",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "We visit graves and place fresh flowers",
+      "czech": "Na hřbitov nosíme čerstvé květiny a tichý pozdrav u pomníku",
+      "transliteration": "Na HRBItov NOsíme ČERstvÉ květiny a TiCHÝ pozdrav u pomníku",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "I’m not alone in this.",
+      "czech": "Nejsem v tom sama.",
+      "transliteration": "NEJsem v TOM saMA.",
+      "category": "Hope",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "I’ll message, even if I’m scared.",
+      "czech": "Napíšu ti, i když se bojím.",
+      "transliteration": "NApíšu ti, i KDYŽ se BOjím.",
+      "category": "Hope",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "Let’s take one slow breath together.",
+      "czech": "Společně se nadechneme pomalu, spolu.",
+      "transliteration": "SPoLečně se NAdechneme poMALU, SPolu.",
+      "category": "Hope",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "I can start again, right now.",
+      "czech": "Můžu začít znovu hned teď.",
+      "transliteration": "MUžu ZAčít ZNOUvu HNED TED.",
+      "category": "Hope",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "Hope is small, but it’s real.",
+      "czech": "Naděje je malá, ale je skutečná.",
+      "transliteration": "NAděje je MAla, aLe je SKUtečná.",
+      "category": "Hope",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "I’ll keep showing up, quietly.",
+      "czech": "Budu se dál ukazovat, potichu.",
+      "transliteration": "BUdu se dál UkaZOVat, poTIChu.",
+      "category": "Hope",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "Even today, I deserve kindness.",
+      "czech": "I dnes si zasloužím laskavost.",
+      "transliteration": "I dnes si ZA_sloužím LASkaVOST.",
+      "category": "Hope",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "Joy shows up in tiny details",
+      "czech": "Radost se mi ukazuje v maličkostech",
+      "transliteration": "RaDOSt se mi ukAzuje v maliČkostech",
+      "category": "Joy",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "I feel joy when I move my body",
+      "czech": "Cítím radost, když rozhýbu tělo",
+      "transliteration": "CÍtím raDOSt, kDyž rozhYbu tĚlo",
+      "category": "Joy",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "My brain finally feels calm and bright",
+      "czech": "Mysl mám konečně klidnou a lehkou",
+      "transliteration": "Mysl mÁM koneČnĚ klidnou a lEHkou",
+      "category": "Joy",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "I caught myself enjoying the moment",
+      "czech": "Přistihla jsem se, že si užívám chvíli",
+      "transliteration": "PŘistihla jseM se, že si uŽÍVÁm chvÍli",
+      "category": "Joy",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "A little kindness from a stranger",
+      "czech": "Jedna malá laskavost od cizího člověka",
+      "transliteration": "JEDna malÁ lASKaVOST od ciZÍho ČloVĚka",
+      "category": "Joy",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "I’m proud of how I handled that",
+      "czech": "Je mi příjemně, jak jsem to zvládla",
+      "transliteration": "Je mi PRIjemNĚ, jak jseM to ZVlaDla",
+      "category": "Joy",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "That playlist made my pace faster",
+      "czech": "Ta hudba mě nakopla a urychlila kroky",
+      "transliteration": "Ta hUDba mĚ naKOpla a uRYchlila kroKy",
+      "category": "Joy",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "I need a same-day prescription renewal.",
+      "czech": "Potřebuju dnes obnovit recept, prosím.",
+      "transliteration": "Potreebju dnes obnovit reCET, prosim.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "Where is the pharmacy here?",
+      "czech": "Kde tady najdu lékárnu?",
+      "transliteration": "Kde tady najdu lekarnu?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "Do you have this medicine in stock?",
+      "czech": "Máte tohle v lékárně skladem?",
+      "transliteration": "Mate tohle v lekarnE skladem?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "Can you check interactions with alcohol?",
+      "czech": "Můžu to kombinovat s alkoholem?",
+      "transliteration": "Muhzhu to kombinovat s alkoholEm?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "Is there a pharmacy open right now?",
+      "czech": "Je teď otevřená nějaká lékárna?",
+      "transliteration": "Je ted otevrenA neka lekarnA?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "Can I pick it up without waiting?",
+      "czech": "Můžu to vyzvednout hned, prosím?",
+      "transliteration": "Muhzhu to vyzvednout hned, prosim?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "What should I do if I miss a dose?",
+      "czech": "Co mám dělat, když vynechám dávku?",
+      "transliteration": "Co mam delat, kdyz vynecham davku?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T22:52:37.879452"
     }
   ],
-  "last_updated": "2026-12-18T08:26:55.102246"
+  "last_updated": "2026-12-18T22:52:37.879452"
 }
