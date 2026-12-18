@@ -32047,7 +32047,399 @@
       "transliteration": "Slozim si jednu pochvalu, pak se nadechnu.",
       "category": "Inspiration",
       "generated_at": "2026-12-17T08:33:24.029264"
+    },
+    {
+      "english": "I want you, right now, here.",
+      "czech": "Chci tě právě teď, tady.",
+      "transliteration": "Chci tE PRÁVĚ TEĎ, TADY.",
+      "category": "Love",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "Look at me, I’m yours.",
+      "czech": "Podívej se na mě, jsem tvá.",
+      "transliteration": "POdÍVej se NA mĚ, JSEM TVÁ.",
+      "category": "Love",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "Your love makes me stronger.",
+      "czech": "Tvoje láska mě dělá silnější.",
+      "transliteration": "TVOJE LÁSKA mě DĚLÁ SILNĚJŠÍ.",
+      "category": "Love",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "I’d choose this life with you.",
+      "czech": "Vybral bych si s tebou i tenhle život.",
+      "transliteration": "VyBrAL bych si S teBOu i TENhle ŽIVOT.",
+      "category": "Love",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "Let’s stay out of trouble, together.",
+      "czech": "Zůstaňme spolu mimo průšvihy.",
+      "transliteration": "ZŮSthŽME SPOlu miMO PRŮŠvihy.",
+      "category": "Love",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "Tell me what you’re feeling.",
+      "czech": "Řekni mi, co právě cítíš.",
+      "transliteration": "ŘEKni mi, co PRÁVĚ CÍTÍŠ.",
+      "category": "Love",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "I’m home when you’re near.",
+      "czech": "Jsem doma, když jsi poblíž.",
+      "transliteration": "JSEM doMA, KDYŽ jsi POBlÍŽ.",
+      "category": "Love",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "Do you offer loyalty points?",
+      "czech": "Máte věrnostní program a body?",
+      "transliteration": "Maaate vErnostní program a body?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "Is there a student member card?",
+      "czech": "Máte slevu pro členy studentského klubu?",
+      "transliteration": "Maaate slevu pro clEny studentskEho klubu?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "Are there eco or recycling discounts?",
+      "czech": "Dáváte slevu za vrácení starého?",
+      "transliteration": "Daaavete slevu za vraCení starého?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "What’s the price with my coupon?",
+      "czech": "Kolik to stojí s mou slevovou kartou?",
+      "transliteration": "Kolik to stojí s mou slevo vou kartou?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "Do you price it by weight?",
+      "czech": "Počítáte to podle váhy?",
+      "transliteration": "Pocítáte to podLe vaHy?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "How much is shipping to my address?",
+      "czech": "Kolik stojí doprava na moji adresu?",
+      "transliteration": "Kolik stojí doprava na moji aDresu?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "Can I choose a different package?",
+      "czech": "Můžu dostat to zboží v jiném balení?",
+      "transliteration": "MuzU dostat to zboží v jiném baLeení?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "Hi, I’m lost, can you help?",
+      "czech": "Ahoj, jsem ztracený, můžete mi pomoct?",
+      "transliteration": "Ahoj, jsem ztráCENý, můžete mi POMOCT?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "Hello, I’m new in town.",
+      "czech": "Dobrý den, jsem tady nově.",
+      "transliteration": "DOBry den, jsem tady NOVĚ",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "Do you prefer English or Czech?",
+      "czech": "Můžete raději mluvit česky, nebo anglicky?",
+      "transliteration": "MŮžete RADěji MLUvit česKY, nebo ANglicky?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "Sorry, can I ask you something?",
+      "czech": "Promiňte, můžu se vás na něco zeptat?",
+      "transliteration": "Promiňte, MŮžu se vás na NĚco zePTAT?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "What’s your name, how should I say it?",
+      "czech": "Jak se jmenujete, a jak to mám vyslovit?",
+      "transliteration": "Jak se JMENujete, a jak to mám vysloVIT?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "I like your style, where did you shop?",
+      "czech": "Líbí se mi váš styl, kde nakupujete?",
+      "transliteration": "LíBÍ se mi váš STYL, kde NAkupuješ?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "Nice to meet you, I’m really grateful.",
+      "czech": "Těší mě, vážně si toho vážím.",
+      "transliteration": "TĚší mě, VÁžně si toho VÁžím",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "Thank you for showing up for me.",
+      "czech": "Děkuju, že jsi tu pro mě.",
+      "transliteration": "Děkuju, že jsi tu PRO mě.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "I’m grateful for your dependable help.",
+      "czech": "Jsem vděčný za tvou spolehlivou pomoc.",
+      "transliteration": "Jsem VĎEČNÝ za tvou spolehlivou POMOC.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "Thanks for taking the time with me.",
+      "czech": "Díky, že sis na mě udělal",
+      "transliteration": "DIky, že sis na MĚ udělal/a ČAS.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "I appreciate your willingness to listen.",
+      "czech": "Oceňuju, že chceš naslouchat.",
+      "transliteration": "Oceňuju, že CHCEŠ NASLOUCHAT.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "Thank you for lifting my mood today.",
+      "czech": "Děkuju, že mi dnes zvedáš náladu.",
+      "transliteration": "Děkuju, že mi DNES ZVEDÁŠ náladu.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "Thanks for helping me sort it out.",
+      "czech": "Díky, že mi pomáháš to srovnat v hlavě.",
+      "transliteration": "DÍky, že mi pomáháš to SROVNAT v hlavě.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "I’m thankful you kept my confidence up.",
+      "czech": "Jsem vděčný, že jsi mi dodal",
+      "transliteration": "Jsem VĎEČNÝ, že jsi mi dodal/a SEBEvědomí.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "I notice what’s going right",
+      "czech": "Všímám si toho, co se daří.",
+      "transliteration": "VŠÍMÁM si TOHO, co SE DAŘÍ.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "My breath resets me in seconds",
+      "czech": "Nadechnu se, a za pár vteřin se vrátím k sobě.",
+      "transliteration": "NÁDECHNU se, a ZA pár VTEŘIN se VRCÍM k SObě.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "I make room for joy today",
+      "czech": "Udělám dnes prostor pro radost.",
+      "transliteration": "UděLÁM dnes PROSTOR pro RAdoST.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "One honest check, then I move",
+      "czech": "Udělám si krátkou upřímnou kontrolu, a jdu dál.",
+      "transliteration": "UděLÁM si KRÁtkou UPŘímnou KONtrolu, a JDU dál.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "I let uncertainty teach me patience",
+      "czech": "Nechám nejistotu učit mě trpělivosti.",
+      "transliteration": "NEchám NEJistotu UČIT mě TRpělivosti.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "I choose the next kind step",
+      "czech": "Vyberu si teď ten další laskavý krok.",
+      "transliteration": "VYbeRUm si TEĎ ten DALší LASKavý KROK.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "I call a friend, even briefly",
+      "czech": "Zavolám kamarádovi, i kdyby to mělo trvat jen chvíli.",
+      "transliteration": "ZAVolám kaMARáDovi, i KDYby to mělo TRVAT jen CHVÍli.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "Is it muggy where you are?",
+      "czech": "Je tu dnes hodně dusno?",
+      "transliteration": "Je tu dnes HONNĚ dusNO?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "I can smell rain in the air.",
+      "czech": "Cítím ve vzduchu, že přijde déšť.",
+      "transliteration": "CITím ve VZDUchu, že přijde DEŠŤ.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "That cloud cover looks thicker now.",
+      "czech": "Ta oblačnost teď vypadá ještě hustěji.",
+      "transliteration": "TA obLAčnost teď vyPÁMá ještě HUSTĚji.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "Did it start raining without warning?",
+      "czech": "Začalo to pršet úplně bez varování?",
+      "transliteration": "ZAčalo to PRŠET úplně bez VAROváNÍ?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "The sunset will be beautiful, I think.",
+      "czech": "Myslím, že ten západ slunce bude krásný.",
+      "transliteration": "MYSlím, že ten ZÁpad SLUNce bude KRÁSNý.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "My umbrella just saved me, wow.",
+      "czech": "Můj deštník mě dnes zachránil.",
+      "transliteration": "můj deŠTNÍK mě dnes ZACHRÁnil.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "How’s the weather on your commute?",
+      "czech": "Jaké to je počasí na cestě do práce?",
+      "transliteration": "JAKÉ to je POčasí na CES.tě do PRAce?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "That works for me, honestly.",
+      "czech": "To mi vyhovuje, upřímně řečeno.",
+      "transliteration": "TO mi VYHOVUJE, UPŘÍMNĚ ŘEČENO.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "I think you’re right, period.",
+      "czech": "Myslím, že máš pravdu, tečka.",
+      "transliteration": "MYSlím, že MÁŠ pravdu, TEČKA.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "I’m nodding along, yes.",
+      "czech": "Přikyvuju, ano.",
+      "transliteration": "PŘIKYVUJU, ANO.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "Exactly, that’s what I meant.",
+      "czech": "Přesně tak, to jsem měl na mysli.",
+      "transliteration": "PŘESNĚ tak, TO jsem MĚL na mysli.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "I agree, and I trust your take.",
+      "czech": "Souhlasím, věřím ti v tomhle směru.",
+      "transliteration": "SOUHLASÍM, VĚŘÍM ti v TOMHLE SMĚRU.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "I’m with you on the reasoning.",
+      "czech": "Jsem s tebou, co se týče úvah.",
+      "transliteration": "JSEM s tebou, CO se TÝČE ÚVAH.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "I can live with that.",
+      "czech": "Tohle mi stačí.",
+      "transliteration": "TOHLE mi STAČÍ.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "I go for a short walk.",
+      "czech": "Dám si krátkou procházku.",
+      "transliteration": "DaM si KRATkou PROcházku",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "I drink coffee, then I read.",
+      "czech": "Dám si kávu a pak čtu.",
+      "transliteration": "DaM si KÁvu a pak ČTU",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "I make breakfast, not just coffee.",
+      "czech": "Uvařím si snídani, ne jen kávu.",
+      "transliteration": "UVARuju si Snídani, ne jen KAvu",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "I water the plants before I leave.",
+      "czech": "Zaliju květiny, než vyrazím.",
+      "transliteration": "ZAliJu KVětiny, neZ vyraZím",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "I take my trash bag out.",
+      "czech": "Vynesu odpadkový pytel.",
+      "transliteration": "VYneSu ODpadkový Pytel",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "I put my keys in the same spot.",
+      "czech": "Klíče dávám pokaždé na stejné místo.",
+      "transliteration": "KLíče DÁvám pokaždé na STEjné MÍsto",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T08:26:55.102246"
+    },
+    {
+      "english": "I double-check my train time.",
+      "czech": "Ještě jednou si zkontroluju čas vlaku.",
+      "transliteration": "JEště JEDnou si ZKONTROLuju čas VLAku",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T08:26:55.102246"
     }
   ],
-  "last_updated": "2026-12-17T08:33:24.029264"
+  "last_updated": "2026-12-18T08:26:55.102246"
 }
