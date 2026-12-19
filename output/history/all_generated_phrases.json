@@ -32831,7 +32831,399 @@
       "transliteration": "Co mam delat, kdyz vynecham davku?",
       "category": "Doctor & Pharmacy",
       "generated_at": "2026-12-18T22:52:37.879452"
+    },
+    {
+      "english": "Can we make Sunday breakfast together?",
+      "czech": "Můžeme spolu připravit nedělní snídani?",
+      "transliteration": "Muzeme spOlu prIpRavit nedelnI snidani?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Where should I hang this photo?",
+      "czech": "Kam mám pověsit tuhle fotku?",
+      "transliteration": "Kam mam poveSit tuhle fotku?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "I’ll help with the homework, too.",
+      "czech": "Pomůžu ti s domácí úlohou, taky.",
+      "transliteration": "Pomuzu ti s domaci ukolou, tAkY.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Did you drink enough water today?",
+      "czech": "Pila jsi dnes dost vody?",
+      "transliteration": "Pila jsi dnes dost vody?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Let’s call Grandma after dinner.",
+      "czech": "Po večeři zavoláme babičce.",
+      "transliteration": "Po veceRi zavolame babicce.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Want to read a bedtime story?",
+      "czech": "Chceš mi přečíst večerní pohádku?",
+      "transliteration": "Chces mi precist veCernI pohadku?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "I’ll wash the cups, you dry them.",
+      "czech": "Umyju hrnky, ty je osušíš.",
+      "transliteration": "Umyju hrnky, ty je osusis.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "I’ll call you after lunch.",
+      "czech": "Zavolám ti po obědě.",
+      "transliteration": "Zavolám TI po OBĚDĚ.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Can we set up a quick call?",
+      "czech": "Můžeme si domluvit krátký hovor?",
+      "transliteration": "MŮŽEME si domluvit KRÁTKÝ HOVOR?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "I need to reach you urgently.",
+      "czech": "Potřebuju se s tebou hned spojit.",
+      "transliteration": "POtřebuju se s teBOU HNED SPOJIT.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Did you get my last text?",
+      "czech": "Dostal jsi můj poslední text?",
+      "transliteration": "DOSTAL jsi MŮJ poslední TEXT?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Text me, when you can, please.",
+      "czech": "Pošli mi zprávu, až budeš moct, prosím.",
+      "transliteration": "POŠLI mi ZPRÁVU, až BUDEŠ moct, PROSÍM.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "I’m trying again now, sorry.",
+      "czech": "Zkouším to znovu teď, promiň.",
+      "transliteration": "ZKOuším to ZNOVU teď, PROMIŇ.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Can I leave a voicemail instead?",
+      "czech": "Můžu ti radši nechat hlasovou zprávu?",
+      "transliteration": "MŮŽU ti RADŠI NECHAT hlasovou ZPRÁVU?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "You show up, even when it s messy",
+      "czech": "Přijdeš, i když je to celé zamotané",
+      "transliteration": "prijdeš, i když je to celé ZAMOTANÉ",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "You get me without explaining everything",
+      "czech": "Rozumíš mi, i když nevysvětluju všechno",
+      "transliteration": "rozumíš mi, i když nevysvěTLUJU VŠECHNO",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "I can be awkward around you",
+      "czech": "U tebe můžu být klidně trapná",
+      "transliteration": "U tebe můžu být klidně TRAPNÁ",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "We protect each other with respect",
+      "czech": "Chráníme si navzájem respektu, i když je spor",
+      "transliteration": "chráNÍME si naVZÁJEM RESPEKTU, i když je SPOR",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "You notice when I fade out",
+      "czech": "Všimneš si, když začnu mizet",
+      "transliteration": "všimneš si, když začnu MI ZET",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Thanks for not judging my silence",
+      "czech": "Díky, že nemáš soudy za moje ticho",
+      "transliteration": "DÍKY, že nemáš Soudy za moje TIcho",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "You remind me who I am",
+      "czech": "Připomeneš mi, kým doopravdy jsem",
+      "transliteration": "přiPOMEneš mi, kým DOOPRAVDY jsem",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Where exactly is the entrance?",
+      "czech": "Kde přesně je ten vchod?",
+      "transliteration": "Kde PŘESně je ten VHOD?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Is there a good route avoiding traffic?",
+      "czech": "Je tu dobrá trasa, která se vyhne provozu?",
+      "transliteration": "Je tu DObrá TRAse, KTERá se vyhne PROvozu?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Can you suggest the quickest stop?",
+      "czech": "Která zastávka je nejlepší vystoupit?",
+      "transliteration": "Která ZASTÁvka je NEJlepší vystoupit?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Which way should I turn at the roundabout?",
+      "czech": "Kudy se jede do kruhového objezdu?",
+      "transliteration": "KUDy se JEde do KRuhového objezdu?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Are there any stairs on the way?",
+      "czech": "Jsou tam cestou schody?",
+      "transliteration": "JSou tam CEStou SCHoDY?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Is the route level most of the way?",
+      "czech": "Je to skoro celé po rovině?",
+      "transliteration": "Je to SKORO celé po ROvině?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Can I walk there with a stroller?",
+      "czech": "Dá se tam dojít i s kočárkem?",
+      "transliteration": "Dá se TAM dojít i s KOčárkem?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "I’m curious about your dating life.",
+      "czech": "Jsem zvědavý na tvoje randění.",
+      "transliteration": "Jsem ZVĚDAVÝ na Tvoje RANDĚNÍ.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Let’s meet somewhere you love.",
+      "czech": "Pojďme se potkat tam, kde se ti líbí.",
+      "transliteration": "POJĎME se POTKAT tam, kde se ti LÍBÍ.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "What’s your ideal first date like?",
+      "czech": "Jak vypadá tvoje ideální první rande?",
+      "transliteration": "Jak VYPADÁ tvoje IDeální PRVNÍ ranDE?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "I love your energy when we talk.",
+      "czech": "Miluju tvoji energii, když si povídáme.",
+      "transliteration": "MIluju Tvoji eNERGii, když si POVÍDÁME.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Tell me what made you smile today.",
+      "czech": "Řekni mi, co tě dneska rozesmálo.",
+      "transliteration": "ŘEKni mi, co tě dneska ROZEsmálo.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "I’d like to be your plus-one.",
+      "czech": "Rád bych byl tvoje plus jedna.",
+      "transliteration": "RÁD bych BÝL tvoje plus JEDNA.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Can we watch something together tonight?",
+      "czech": "Můžeme se dneska večer spolu dívat na film?",
+      "transliteration": "MŮŽEME se dneska VeČER SPOLU DÍVAT na FILM?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Speak the truth, without the sting.",
+      "czech": "Řekni pravdu, bez zbytečné ostrosti.",
+      "transliteration": "Rekni pravdu, bez zbytecne OSTROSTI.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Fix what you can, release the rest.",
+      "czech": "Oprav to, co jde, a zbytek pusť.",
+      "transliteration": "OPRAV to, co jde, a zbytek PUSŤ.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Some lessons arrive through discomfort.",
+      "czech": "Někdy k moudrosti vede i nepohodlí.",
+      "transliteration": "NEkdy k Moudrosti vede i nePOHODLI.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Trust your gut, then verify.",
+      "czech": "Věř svému citu a pak si to ověř.",
+      "transliteration": "Ver SVE MU citu a pak si to OVEŘ.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Do fewer things, but do them well.",
+      "czech": "Dělej míň věcí, ale porádně.",
+      "transliteration": "DElej MIN veci, ale PORADne.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Your past isn’t your whole story.",
+      "czech": "Minulost není celý tvůj příběh.",
+      "transliteration": "MINULost neni cely tvuj priBĚH.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Wait before you promise anything.",
+      "czech": "Než něco slíbíš, chvíli se zastav.",
+      "transliteration": "NEŽ neco Slibis, chvil i se ZAstav.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Notice your feet pressing into floor",
+      "czech": "Všímej si, jak ti chodidla tlačí do podlahy.",
+      "transliteration": "VŠÍMEJ si, jak ti CHODIDLA tlačí do PODLAHY.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Feel the ground support you right now",
+      "czech": "Cítíš, že tě právě teď podpírá zem.",
+      "transliteration": "CÍTÍŠ, že tě PRÁVĚ teď PODPÍRÁ zem.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Soften your shoulders, then smile inside",
+      "czech": "Uvolni ramena, a pak se v duchu usměj.",
+      "transliteration": "U V O L N I raMENA, a pak se v duchu USMĚJ.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Let your breath find a steady rhythm",
+      "czech": "Nech dech, aby si našel svůj klidný rytmus.",
+      "transliteration": "NECH dech, aby si NAŠEL svůj KLIDNÝ rytmus.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Pause and listen to the room",
+      "czech": "Na chvíli se zastav, a jen poslouchej ten prostor.",
+      "transliteration": "NA chvíli se ZASTAV, a jen PO S LOUCHEJ ten PROSTOR.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Name colors you see without judging",
+      "czech": "Pojmenuj si barvy, které právě vidíš, bez hodnocení.",
+      "transliteration": "POJMENUJ si BARVY, které PRÁVĚ vidíš, bez HO DNO CENÍ.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Notice your hands asking for nothing",
+      "czech": "Vnímej ruce, jako by chtěly jen být, nic víc.",
+      "transliteration": "VNÍMEJ ruce, jako by chtěly jen BÝT, nic VÍC.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "Ask for help, before you break.",
+      "czech": "Požádám o pomoc, než se zlomím.",
+      "transliteration": "POžáDÁM o POMOC, než se ZLOMÍM.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "I’ll admit I don’t know yet.",
+      "czech": "Přiznám, že ještě nevím.",
+      "transliteration": "PŘIZnám, že JEŠTĚ neVÍM.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "I’ll face it, even if tense.",
+      "czech": "Postavím se tomu, i když mi je úzko.",
+      "transliteration": "POSTAVím se toMU, i KDYŽ mi je UZKO.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "I’ll keep my word, no excuses.",
+      "czech": "Splním, co jsem slíbil, bez výmluv.",
+      "transliteration": "SPLním, co jsem SLÍbil, bez VÝmluv.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "I’ll speak up for the quiet ones.",
+      "czech": "Zastanu se těch, kterým nikdo nedává hlas.",
+      "transliteration": "ZAStanU se tĚCH, kteRÝM nikdo neDÁVÁ hlas.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "I’ll walk away before I snap.",
+      "czech": "Odejdu dřív, než se rozčílím.",
+      "transliteration": "OdeJDU DŘÍv, než se rozČÍlím.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T08:01:10.888607"
+    },
+    {
+      "english": "I’ll tell the truth in one sentence.",
+      "czech": "Řeknu pravdu jednou větou.",
+      "transliteration": "Řeknu PRAVdu JEdnou VĚtou.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T08:01:10.888607"
     }
   ],
-  "last_updated": "2026-12-18T22:52:37.879452"
+  "last_updated": "2026-12-19T08:01:10.888607"
 }

@@ -1259,7 +1259,39 @@
     {
       "category": "Doctor & Pharmacy",
       "date": "2026-12-18"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-19"
+    },
+    {
+      "category": "Phone Calls & Messages",
+      "date": "2026-12-19"
+    },
+    {
+      "category": "Friendship",
+      "date": "2026-12-19"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2026-12-19"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2026-12-19"
+    },
+    {
+      "category": "Wisdom",
+      "date": "2026-12-19"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2026-12-19"
+    },
+    {
+      "category": "Courage",
+      "date": "2026-12-19"
     }
   ],
-  "last_updated": "2026-12-18T22:52:37.901406"
+  "last_updated": "2026-12-19T08:01:10.918111"
 }
