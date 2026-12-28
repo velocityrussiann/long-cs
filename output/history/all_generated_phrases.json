@@ -36359,7 +36359,399 @@
       "transliteration": "NEMUZU PRESTAT to PREHANET v HLAVE.",
       "category": "Feelings & Emotions",
       "generated_at": "2026-12-27T08:58:25.830342"
+    },
+    {
+      "english": "I’ll let you finish, then I’ll reply.",
+      "czech": "Nechám tě doříkat, pak odpovím.",
+      "transliteration": "Necham te dorikat, pak odpovim.",
+      "category": "Patience",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Take your time, I’m here with you.",
+      "czech": "Vezmi si čas, jsem tady s tebou.",
+      "transliteration": "Vezmi si cas, jsem tady s tebou.",
+      "category": "Patience",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Let’s pause, no need to rush.",
+      "czech": "Uděláme si pauzu, nemusíme spěchat.",
+      "transliteration": "Udelame si pauzu, nemusime spěchat.",
+      "category": "Patience",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "We can go slowly, one point at a time.",
+      "czech": "Můžeme to vzít pomalu, po jednom bodu.",
+      "transliteration": "Muzeme to vzit pomalu, po jednom bodu.",
+      "category": "Patience",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "I’m not in a hurry, really.",
+      "czech": "Nejsem ve spěchu, opravdu.",
+      "transliteration": "Nejsem ve spěchu, opravdu.",
+      "category": "Patience",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Wait, let me process what you said.",
+      "czech": "Počkej, potřebuji si to vstřebat.",
+      "transliteration": "Pockej, potrebuji si to vstrebt.",
+      "category": "Patience",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Slow down, I want to get it right.",
+      "czech": "Zpomal, chci to pochopit správně.",
+      "transliteration": "Zpomal, chci to pochopit spravne.",
+      "category": "Patience",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "I uncurl my shoulders, stay balanced.",
+      "czech": "Uvolním ramena, a zůstanu vyrovnaný.",
+      "transliteration": "Uvolním ramena, a zůstanu vyrovnaný.",
+      "category": "Balance",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "I breathe out longer than I inhale.",
+      "czech": "Vydechuju o trochu déle než se nadechuju.",
+      "transliteration": "Vydechuju o trochu déle než se nadechuju.",
+      "category": "Balance",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "I feel both sides, then decide.",
+      "czech": "Cítím obě strany, a pak se rozhodnu.",
+      "transliteration": "Cítím obě strany, a pak se rozhodnu.",
+      "category": "Balance",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "My feet say yes, my thoughts slow.",
+      "czech": "Moje nohy říkají ano, a myšlenky zpomalují.",
+      "transliteration": "Moje nohy říkají ano, a myšlenky zpomalují.",
+      "category": "Balance",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "I loosen my jaw, soften my balance.",
+      "czech": "Uvolním čelist, a srovnám se.",
+      "transliteration": "Uvolním čelist, a srovnám se.",
+      "category": "Balance",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "I keep my weight centered, quietly.",
+      "czech": "Držím svoji váhu uprostřed, potichu.",
+      "transliteration": "Držím svoji váhu uprostřed, potichu.",
+      "category": "Balance",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "I pause, then choose the gentlest action.",
+      "czech": "Na chvíli se zastavím, a zvolím tu nejjemnější možnost.",
+      "transliteration": "Na chvíli se zastavím, a zvolím tu nejjemnější možnost.",
+      "category": "Balance",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Can I get it medium spicy?",
+      "czech": "Můžu to prosím středně pálivé?",
+      "transliteration": "Mužu to prosím S TŘ E D N Ě pálivé?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "I need it without nuts.",
+      "czech": "Potřebuji to bez ořechů.",
+      "transliteration": "Po TŘ E B U JI to bez OŘ E CHŮ.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Can I add extra cheese?",
+      "czech": "Můžu si přidat extra sýr?",
+      "transliteration": "Mužu si PŘ I D A T eXTRA sýr?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Could I get it less salty?",
+      "czech": "Můžete to udělat méně slané?",
+      "transliteration": "Můžete to udělat MÉNĚ slané?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Is this good for vegetarians?",
+      "czech": "Je to vhodné pro vegetariány?",
+      "transliteration": "Je to VHO D NÉ pro VEGEtaRIÁNy?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Can I order just a salad?",
+      "czech": "Můžu si dát jen salát?",
+      "transliteration": "Mužu si dát jen SA LÁT?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Do you offer soup of the day?",
+      "czech": "Máte polévku dne?",
+      "transliteration": "Máte poLĚvku dne?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Do they have chest pain right now?",
+      "czech": "Mají teď bolest na hrudi?",
+      "transliteration": "MAjí teď BOlest na HRudi?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Ask about sudden shortness of breath.",
+      "czech": "Zeptat se, jestli nemají náhle dušnost.",
+      "transliteration": "ZEPtát se, jestli neMAjí NÁhle DUŠnost.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Check if their lips look blue.",
+      "czech": "Podívejte se, jestli jim modrají rty.",
+      "transliteration": "POdivejte se, jestli jim MODraji RTy.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "If unconscious, check breathing immediately.",
+      "czech": "Když jsou v bezvědomí, okamžitě zkontrolujte dýchání.",
+      "transliteration": "Když jsou v BEZvědomí, OKamžitě ZKonTROlujte DÝchání.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Start CPR if they are not breathing.",
+      "czech": "Začněte resuscitaci, pokud nedýchají.",
+      "transliteration": "ZACněte reSUScitaci, poKUD neDÝchají.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Use the AED if available nearby.",
+      "czech": "Když je poblíž AED, použijte ho.",
+      "transliteration": "Když je poBLÍŽ AED, pouŽIJte ho.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Keep them warm while help is coming.",
+      "czech": "Udržujte je v teple, než přijde pomoc.",
+      "transliteration": "UDrŽUjte je v TEple, než přiJDE poMOC.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "I grow when I finish things",
+      "czech": "Rostu, když dokončím věci.",
+      "transliteration": "Rostu, když dokončím věci.",
+      "category": "Growth",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Today I stretch, not strain",
+      "czech": "Dnes se roztahuju, ne tlačím silou.",
+      "transliteration": "DNES se roztahuju, ne tlačím SILOU.",
+      "category": "Growth",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "My growth comes from honest effort",
+      "czech": "Můj růst přichází z poctivé práce.",
+      "transliteration": "MŮJ růst PŘICHÁZÍ z POCTIVÉ práce.",
+      "category": "Growth",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "I’m building skills that travel with me",
+      "czech": "Budují si dovednosti, které mi zůstanou.",
+      "transliteration": "BUduju si dovednosti, KTERÉ mi zůstanou.",
+      "category": "Growth",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Small changes, real momentum, every day",
+      "czech": "Malé změny, opravdové tempo, každý den.",
+      "transliteration": "Malé ZMĚNY, opravdové TEMPO, KAŽDÝ den.",
+      "category": "Growth",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "I practice, then I notice the shift",
+      "czech": "Cvičím a pak si všímám změny.",
+      "transliteration": "CVičím a pak si VŠÍMÁM ZMĚNY.",
+      "category": "Growth",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "I learn to stay with discomfort",
+      "czech": "Učím se vydržet nepohodlí.",
+      "transliteration": "UČÍM se vydržet nePOHODLÍ.",
+      "category": "Growth",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Does this tram go after 10?",
+      "czech": "Jezdí tenhle tram i po desáté?",
+      "transliteration": "YEZ-dee ten-hle tramm ee po DE-sat-eh",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Is there service on Sunday?",
+      "czech": "Je tu v neděli nějaká doprava?",
+      "transliteration": "YEH too v NE-deli YAK-a doprava",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "I need a wheelchair accessible route.",
+      "czech": "Potřebuju trasu bezbariérovou.",
+      "transliteration": "PO-trzhe-BOO-yoo tra-zoo bez-ba-ree-eh-roo-oo",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Does this line have night buses?",
+      "czech": "Jezdí tady v noci i noční bus?",
+      "transliteration": "YEZ-dee ta-dee v NO-chee ee NOCH-nee bus",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "How much is a single ride?",
+      "czech": "Kolik stojí jedna jízda?",
+      "transliteration": "KO-lik STO-yee YED-na YIZ-da",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Where is the stop for airport?",
+      "czech": "Kde je zastávka na letiště?",
+      "transliteration": "Kde yeh zas-taav-ka na LEH-tis-she",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Can I bring a bicycle on board?",
+      "czech": "Můžu si vzít kolo do MHD?",
+      "transliteration": "Moo-zhoo see VZ-eet KO-lo do em-eh-dey",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Thank you for being so kind.",
+      "czech": "Děkuju, že jsi tak laskavý.",
+      "transliteration": "DYekuju, ze ses tak LASKAVY.",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "You made it feel safe to ask.",
+      "czech": "Udělal jsi to bezpečné se zeptat.",
+      "transliteration": "Udĕlal jsi to BEZPEČNÉ SE ZEPteat.",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "That meant a lot to me.",
+      "czech": "To pro mě znamenalo hodně.",
+      "transliteration": "To PRO mě znamenalo HODNĚ.",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Your words were gentle and clear.",
+      "czech": "Tvá slova byla jemná a jasná.",
+      "transliteration": "Tvá slova BYLA JEMNÁ a JASNÁ.",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "You helped me feel less alone.",
+      "czech": "Pomohl jsi mi cítit se míň sám.",
+      "transliteration": "Pomohl jsi mi CÍTIT SE MIN sám.",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "I noticed you treated me with respect.",
+      "czech": "Všiml jsem si, jak mě respektuješ.",
+      "transliteration": "VSiml jsem si, jak me RESPEKTUJEŠ.",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Thanks for checking the small details.",
+      "czech": "Díky, že ses zajímal i o drobnosti.",
+      "transliteration": "Díky, ze ses zajimal i o DROBnosti.",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Where are the water fountains?",
+      "czech": "Kde jsou fontánky na vodu?",
+      "transliteration": "Kde jsou fONTAnky na vodu?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Can I join a beginner circuit?",
+      "czech": "Můžu se přidat k začátečnickému kruhovému tréninku?",
+      "transliteration": "MŮžu se pŘidat k začátečnICKému KRUhovému tréninku?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Do you have a locker for keys?",
+      "czech": "Můžu si tu zamknout klíče ve skříňce?",
+      "transliteration": "MŮžu si tu zaMKNout KLíče ve S KŘÍnce?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "How do I warm up properly?",
+      "czech": "Jak se tady správně zahřát před cvičením?",
+      "transliteration": "JAK se tady SPraVnĚ zaHRÁt PŘED cvičením?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "I need advice on my form.",
+      "czech": "Potřebuju poradit s technikou.",
+      "transliteration": "POtřebuju poRADit s techNIkou.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "What classes help with posture?",
+      "czech": "Které lekce zlepšují držení těla?",
+      "transliteration": "KTERÉ L E Kce ZLEPšují DRŽENí TĚla?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-28T09:56:11.022846"
+    },
+    {
+      "english": "Can I use the suspension straps?",
+      "czech": "Můžu tady používat závěsné popruhy TRX?",
+      "transliteration": "MŮžu tady pouŽÍvat ZÁvěsné poPRUH y TRX?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-28T09:56:11.022846"
     }
   ],
-  "last_updated": "2026-12-27T08:58:25.830342"
+  "last_updated": "2026-12-28T09:56:11.022846"
 }
