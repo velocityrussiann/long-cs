@@ -1675,7 +1675,39 @@
     {
       "category": "Dating & Romance",
       "date": "2026-12-31"
+    },
+    {
+      "category": "Friendship",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Wisdom",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Phone Calls & Messages",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Strength",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Confidence",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Self Improvement",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Perseverance",
+      "date": "2027-01-01"
     }
   ],
-  "last_updated": "2026-12-31T09:32:51.772022"
+  "last_updated": "2027-01-01T09:54:20.545543"
 }
