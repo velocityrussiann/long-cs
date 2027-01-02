@@ -38319,7 +38319,399 @@
       "transliteration": "NEvzdávám to, když se VÝsledky nehrnou",
       "category": "Perseverance",
       "generated_at": "2027-01-01T09:54:20.512656"
+    },
+    {
+      "english": "Is breakfast served on weekends?",
+      "czech": "Podává se snídaně i o víkendu?",
+      "transliteration": "PODÁVÁ se SNÍDANĚ i o VÍKENdu?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Do you have family apartments available?",
+      "czech": "Máte volné rodinné apartmány?",
+      "transliteration": "Máte VOlné roDINné aPARTmány?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Do you allow pets here?",
+      "czech": "Dovolujete ubytování s domácími mazlíčky?",
+      "transliteration": "DOVOLUjete uBYTOVÁNÍ s DOmaCÍmi MAZlÍČKY?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Is there a minibar in my room?",
+      "czech": "Je v pokoji minibar?",
+      "transliteration": "Je v poKOJi miNIBAR?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Does the room have a desk?",
+      "czech": "Je v pokoji pracovní stůl?",
+      "transliteration": "Je v poKOJi PRAcovní stůl?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Can I get extra towels, please?",
+      "czech": "Můžu dostat extra ručníky, prosím?",
+      "transliteration": "MŮŽu dosTAT exTRA RUČNíky, proSÍM?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Where can I get laundry service?",
+      "czech": "Kde je služba praní prádla?",
+      "transliteration": "Kde je SLUžba PRÁNÍ prÁdla?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "I’m starting a weekend book swap.",
+      "czech": "Začínám o víkendech knižní výměnu.",
+      "transliteration": "Zacinuju o vikendech knizni vyvenu.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "I do yoga stretches at home.",
+      "czech": "Dělám doma jógové protažení.",
+      "transliteration": "Delam doma jógové protazeni.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "I paint small scenes for fun.",
+      "czech": "Malujeme si pro radost malé scény.",
+      "transliteration": "Malujemes si pro radost male sceny.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "I volunteer at a local animal shelter.",
+      "czech": "Dobrovolničím v místním útulku pro zvířata.",
+      "transliteration": "Dobrovolnicim v mistnim utulku pro zvivata.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "I try making pasta from scratch.",
+      "czech": "Zkouším si doma vyrobit čerstvé těstoviny.",
+      "transliteration": "Zkousim si doma vyrobit cerstve testoviny.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "I go to a trivia night.",
+      "czech": "Jdu na pub kvíz, nebojím se.",
+      "transliteration": "Jdu na pub kviz, nebojim se.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "I play darts with coworkers after work.",
+      "czech": "Hraju šipky s kolegy po práci.",
+      "transliteration": "Hraju sipky s kolegy po praci.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Show your draft to one friend.",
+      "czech": "Ukaz to první skicu jedné kamarádce,",
+      "transliteration": "UKAŽ to PRVNÍ SKICU jedné KAMARÁDCE,",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Do it sideways, not head-on.",
+      "czech": "Zkus to obchvatně, ne čelně,",
+      "transliteration": "ZKUS to OBCHVATNĚ, NE ČELNĚ,",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Turn a complaint into a concept.",
+      "czech": "Proměň stížnost v nápad,",
+      "transliteration": "PROMĚŇ STÍŽNOST v NÁPAD,",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Use what you already have today.",
+      "czech": "Využ, co máš po ruce už dnes,",
+      "transliteration": "VYUŽ, co MÁŠ po RUCE uŽ DNES,",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Ask, what would make this fun?",
+      "czech": "Ptej se, co by to udělalo zábavnější,",
+      "transliteration": "PTEJ se, co by to UDĚLALO zÁBAVNĚJŠÍ,",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Explain it like a bedtime story.",
+      "czech": "Vyprávěj to jako pohádku na dobrou noc,",
+      "transliteration": "VYPRÁVĚJ to JAKO pohÁdku na DOBROU NOC,",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Map your idea to a real problem.",
+      "czech": "Připoj svůj nápad k reálnému problému,",
+      "transliteration": "PŘIPOJ svůj NÁPAD k REÁLNÉMU PROBLÉMU,",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "I feel safe with you nearby.",
+      "czech": "Cítím se s tebou nablízku v bezpečí.",
+      "transliteration": "Cítím se s tebou NÁBLIŽKU v Bezpečí.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "That compliment made my cheeks warm.",
+      "czech": "Ten kompliment mi rozjasnil tváře.",
+      "transliteration": "Ten kompliment mi ROZJASNIL tváře.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "I’m frustrated, but I won’t quit.",
+      "czech": "Jsem frustrovaný, ale nevzdám to.",
+      "transliteration": "Jsem frustrovaný, ale NEvzdám to.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "I feel lighter after saying it out loud.",
+      "czech": "Je mi lehčeji, když to řeknu nahlas.",
+      "transliteration": "Je mi LEHČEJI, když to řeknu NÁHLAS.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "I’m annoyed, and I need space.",
+      "czech": "Jsem otrávený, a potřebuji chvíli sám.",
+      "transliteration": "Jsem OTRÁVENÝ, a POTŘEBUJI chvíli SÁM.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Right now I feel stretched thin.",
+      "czech": "Teď se cítím natažený až na doraz.",
+      "transliteration": "Teď se cítím NATAŽENÝ až na DORAZ.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "I’m proud, because I showed up anyway.",
+      "czech": "Jsem hrdý, protože jsem stejně přišel.",
+      "transliteration": "Jsem HRDÝ, protože jsem stejně PŘIŠEL.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Where’s the meeting room 3B?",
+      "czech": "Kde je zasedací místnost 3B?",
+      "transliteration": "Kde JE zaSEDaCÍ MÍSTnost 3B?",
+      "category": "Work & Office",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "I have a question about payroll.",
+      "czech": "Mám dotaz k mzdám, prosím.",
+      "transliteration": "MÁm doTAZ k MZDÁM, PROSÍM.",
+      "category": "Work & Office",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Can I order a replacement cable?",
+      "czech": "Můžu objednat náhradní kabel?",
+      "transliteration": "MÓžu obJEDnat NÁhradní KÁbel?",
+      "category": "Work & Office",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Please update my status in Jira.",
+      "czech": "Prosím aktualizujte můj stav v Jira.",
+      "transliteration": "PROSÍM aKTualiZUJte MŮJ stav v JEE-ře.",
+      "category": "Work & Office",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Who can approve this purchase?",
+      "czech": "Kdo to může schválit jako nákup?",
+      "transliteration": "Kdo TO moHOU schVÁlit jaKo NÁkup?",
+      "category": "Work & Office",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "I need to print a scan bundle.",
+      "czech": "Potřebuji vytisknout balík naskenovaných dokumentů.",
+      "transliteration": "POTŘEbuJI vyTISKnout BÁlík naskenovaných dokuMENTŮ.",
+      "category": "Work & Office",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Is there a phone for helpdesk?",
+      "czech": "Je tady telefon na IT podporu?",
+      "transliteration": "JE taDY teLEfon na IT POdporu?",
+      "category": "Work & Office",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "I’ll make it easier, then start.",
+      "czech": "Ulehčím si to, a začnu.",
+      "transliteration": "ULEHCIM si to, a zacnu.",
+      "category": "Motivation",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Set a timer, not a mood.",
+      "czech": "Nastavím si budík, ne náladu.",
+      "transliteration": "NASTAVIM si BUDIK, ne NALADU.",
+      "category": "Motivation",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Break it into two-minute chunks.",
+      "czech": "Rozdělím to na dvouminutové kousky.",
+      "transliteration": "ROZDĚLIM to na dvouMINUTOVE KOUSKY.",
+      "category": "Motivation",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Let discomfort be the signal, not stop.",
+      "czech": "Nepříjemnost beru jako signál, ne jako stopku.",
+      "transliteration": "NEPRIJEMNOST beru JAKO SIGNAL, ne JAKO STOPKU.",
+      "category": "Motivation",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Start with water, then one task.",
+      "czech": "Nejdřív sklenice vody, a pak jedna věc.",
+      "transliteration": "NEJDŘIV SKLENICE vody, a PAK jedna VEC.",
+      "category": "Motivation",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "I’m allowed to be beginner at this.",
+      "czech": "Můžu být začátečník, a stejně jít dál.",
+      "transliteration": "MUZU byt ZACATECNIK, a STEJNE jit DAL.",
+      "category": "Motivation",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "One checkmark proves I can.",
+      "czech": "Jeden zaškrtávací bod mi ukáže, že to jde.",
+      "transliteration": "JEDEN ZASKRTAVACI bod mi U KAŽE, ze to JDE.",
+      "category": "Motivation",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "I choose what makes me kinder.",
+      "czech": "Volím, co mě dělá laskavějším.",
+      "transliteration": "Volím, co mě dělá laskavějším.",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "My why shows up in my choices.",
+      "czech": "Můj proč se ukazuje v mých volbách.",
+      "transliteration": "Můj proč se ukazuje v mých volbách.",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "I stop chasing, start serving.",
+      "czech": "Přestávám honit pozlátko, začínám sloužit.",
+      "transliteration": "Přestávám honit pozlátko, začínám sloužit.",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "I make room for curiosity.",
+      "czech": "Dávám prostor zvědavosti.",
+      "transliteration": "Dávám prostor zOpědavosti.",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "I turn mistakes into teaching moments.",
+      "czech": "Měním chyby v učící chvíle.",
+      "transliteration": "Měním chyby v učící chvíle.",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "I live as if effort matters.",
+      "czech": "Žiju tak, jako by úsilí mělo smysl.",
+      "transliteration": "Žiju tak, jako by úsilí mělo smysl.",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "I choose presence over being busy.",
+      "czech": "Volím přítomnost před zaneprázdněností.",
+      "transliteration": "Volím přítomnost před zaneprázdněností.",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "What pastries are gluten-free today?",
+      "czech": "Jaké máte dnes bezlepkové pečivo?",
+      "transliteration": "JAKÉ má te dnes BEZLEPKOVÉ PEČIVO",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Can I get a butter croissant?",
+      "czech": "Můžu si dát máslový croissant?",
+      "transliteration": "MŮŽU si dát MÁSlový KROISSANT",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Do you offer oat milk for coffee?",
+      "czech": "Máte do kávy ovesné mléko?",
+      "transliteration": "MÁTE do KÁVY OVESNÉ mléko",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Is there decaf coffee available?",
+      "czech": "Máte bezkofeinovou kávu?",
+      "transliteration": "MÁTE BEZKOFEINOVOU kÁVU",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "What kind of coffee beans do you use?",
+      "czech": "Jaká káva tu nejčastěji používáte?",
+      "transliteration": "JAKÁ KÁVA tu NEJČASTĚJI používáte",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Can I get a latte to go?",
+      "czech": "Můžu si dát latté s sebou?",
+      "transliteration": "MŮŽU si dát LAT-te s SEBOU",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T09:17:10.419601"
+    },
+    {
+      "english": "Do you have cappuccino today?",
+      "czech": "Dáte si u vás cappuccino?",
+      "transliteration": "DAte si u VÁS kap puchíno",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T09:17:10.419601"
     }
   ],
-  "last_updated": "2027-01-01T09:54:20.512656"
+  "last_updated": "2027-01-02T09:17:10.419601"
 }

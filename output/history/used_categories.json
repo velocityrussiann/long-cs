@@ -1707,7 +1707,39 @@
     {
       "category": "Perseverance",
       "date": "2027-01-01"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Hobbies & Free Time",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Creativity",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Feelings & Emotions",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Work & Office",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Motivation",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Purpose",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Coffee Shop & Bakery",
+      "date": "2027-01-02"
     }
   ],
-  "last_updated": "2027-01-01T09:54:20.545543"
+  "last_updated": "2027-01-02T09:17:10.439081"
 }
